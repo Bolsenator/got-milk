@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://dxnul8k4lxdyh"]
+
+[ext_resource type="Script" uid="uid://ccb8uyo8th4su" path="res://ui/credits/credits.gd" id="1_2n5wy"]
+[ext_resource type="Theme" uid="uid://bkeh78fptsoaf" path="res://ui/theme/ui_theme.tres" id="1_ydyd3"]
+
+[node name="Credits" type="Control" unique_id=834094622]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2n5wy")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=707328379]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.003921569, 0.019607844, 0.09803922, 1)
+
+[node name="Label" type="RichTextLabel" parent="." unique_id=2121571127]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.27400002
+anchor_top = 0.185
+anchor_right = 0.77300006
+anchor_bottom = 0.87500006
+offset_left = -0.08001709
+offset_top = 0.19999695
+offset_right = 0.83984375
+offset_bottom = -6.1035156e-05
+theme = ExtResource("1_ydyd3")
+theme_override_font_sizes/normal_font_size = 16
+bbcode_enabled = true
+text = "Got Milk? — Credits & Third-Party Attributions
+
+The assets listed below are used under their own separate licenses and
+are NOT covered by the \"All Rights Reserved\" terms in LICENSE.txt — see
+each entry for what's actually permitted.
+
+Pixel Art — VEXED (https://v3x3d.itch.io/)
+---------------------------------------------
+Used and modified (recolored and edited to varying degrees) under the
+pack'sstated terms on the creator's itch.io art pack pages, retrieved
+September 2026: \"These assets can be used in commercial projects, and
+edited. Credit is appreciated.\"
+
+Assets used:
+- \"Demonic Dungeon\" (base pack)
+- \"Demonic Dungeon - Arid Underground Expansion Pack\" (expansion pack)
+- \"Demonic Dungeon - Building Interior\" (expansion pack)
+- \"Demonic Dungeon - Frozen Cavern\" (expansion pack)
+- \"Demonic Dungeon - Haunted Temple\" (expansion pack)
+- \"Demonic Dungeon - Magma Maze\" (expansion pack)
+- \"Demonic Dungeon - User Interface\" (expansion pack)
+
+Fonts
+-----
+\"Logic Loop\"
+by VEXED — https://v3x3d.itch.io/
+Licensed under Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/deed.en
+
+Background Music
+-----------------
+\"8bit Dungeon Boss\"
+by Kevin MacLeod — https://incompetech.com/
+Licensed under Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Sound Effects
+-------------
+\"Pixel Combat\" SFX pack
+by Helton Yan — https://heltonyan.itch.io/
+Licensed under Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Engine
+------
+Godot Engine — https://godotengine.org/
+Copyright (c) 2014-present Godot Engine contributors
+Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur
+Licensed under the MIT License
+Full contributor list & license text:
+https://github.com/godotengine/godot/blob/master/COPYRIGHT.txt
+"
+
+[node name="MainMenuButton" type="Button" parent="." unique_id=424907275]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.049000002
+anchor_top = 0.08400001
+anchor_right = 0.23900001
+anchor_bottom = 0.21000001
+offset_left = -0.08000183
+offset_top = 0.27999115
+offset_right = -273.88
+offset_bottom = -101.8
+scale = Vector2(4, 4)
+theme = ExtResource("1_ydyd3")
+text = "MAIN MENU"
+
+[connection signal="pressed" from="MainMenuButton" to="." method="_on_main_menu_button_pressed"]
