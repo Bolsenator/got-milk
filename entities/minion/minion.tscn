@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c7h2bw03q2tu0"]
 
 [ext_resource type="Script" uid="uid://daya5063y5353" path="res://entities/minion/minion.gd" id="1_syyib"]
-[ext_resource type="Resource" uid="uid://dsq50ssb2lm7y" path="res://data/stats/minion_basic_stat_block.tres" id="2_ai3kx"]
+[ext_resource type="Resource" uid="uid://dsq50ssb2lm7y" path="res://data/stats/minion_basic_base_stat_block.tres" id="2_ai3kx"]
 [ext_resource type="Texture2D" uid="uid://7x3ghr46v6sf" path="res://entities/minion/minion_basic_idle.png" id="2_awkh2"]
 [ext_resource type="Texture2D" uid="uid://bj4ytbdijrpsb" path="res://entities/minion/minion_basic_attack.png" id="2_sy8s3"]
 [ext_resource type="AudioStream" uid="uid://ca734tmp2e7ej" path="res://assets/sfx/follower_attack.wav" id="3_sy8s3"]
@@ -38,7 +38,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_sy8s3")
 }],
-"loop": false,
+"loop": 0,
 "name": &"attack",
 "speed": 5.0
 }, {
@@ -52,7 +52,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_s7sby")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 5.0
 }]
@@ -163,7 +163,6 @@ collision_layer = 32
 collision_mask = 32
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MinionToMinionHitbox" unique_id=297053201]
-visible = false
 position = Vector2(0, 4)
 shape = SubResource("CapsuleShape2D_6srdf")
 

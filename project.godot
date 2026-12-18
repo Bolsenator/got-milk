@@ -101,25 +101,55 @@ renderer/rendering_method="forward_plus"
 [xogot]
 
 project/editorState=[{
-"column": 21,
-"line": 2,
-"path": "res://ui/main_menu/main_menu.gd",
+"column": 0,
+"line": 4,
+"path": "res://scripts/stats/minion_type_id.gd",
 "type": "file"
 }, {
-"column": 53,
-"current": true,
-"line": 23,
-"path": "res://autoload/game_manager.gd",
+"column": 0,
+"line": 6,
+"path": "res://scripts/stats/base_stat_block.gd",
 "type": "file"
 }, {
 "column": 0,
 "line": 0,
-"path": "res://world/level.gd",
+"path": "res://scripts/stats/base_stat_definition.gd",
 "type": "file"
 }, {
-"column": 22,
-"line": 4,
-"path": "res://ui/credits/credits.gd",
+"column": 0,
+"line": 0,
+"path": "res://scripts/stats/stat_block.gd",
+"type": "file"
+}, {
+"column": 19,
+"line": 15,
+"path": "res://scripts/stats/stat_id.gd",
+"type": "file"
+}, {
+"column": 0,
+"line": 0,
+"path": "res://scripts/stats/stat_modifier.gd",
+"type": "file"
+}, {
+"column": 0,
+"line": 0,
+"path": "res://scripts/loadout/minion_loadout.gd",
+"type": "file"
+}, {
+"column": 47,
+"current": true,
+"line": 6,
+"path": "res://scripts/stats/minion_definition.gd",
+"type": "file"
+}, {
+"column": 0,
+"line": 2,
+"path": "res://entities/minion/minion.gd",
+"type": "file"
+}, {
+"column": 11,
+"line": 2,
+"path": "res://scripts/stats/attack_definition.gd",
 "type": "file"
 }]
 project/shaderEditorState=[]

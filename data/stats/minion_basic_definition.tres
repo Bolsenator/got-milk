@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="MinionDefinition" format=3 uid="uid://cwi6pumxwvlm0"]
+
+[ext_resource type="Script" uid="uid://dp6r6uhmtbf7l" path="res://scripts/stats/minion_definition.gd" id="1_1t66y"]
+
+[resource]
+script = ExtResource("1_1t66y")
+metadata/_custom_type_script = "uid://dp6r6uhmtbf7l"
