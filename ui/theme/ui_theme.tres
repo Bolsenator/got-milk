@@ -3,10 +3,10 @@
 [ext_resource type="FontFile" uid="uid://cooehyuud1oi7" path="res://ui/theme/fonts/TallymarkMono.ttf" id="1_jvtyi"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jvtyi"]
+content_margin_left = -200.0
 draw_center = false
 border_width_bottom = 1
 border_color = Color(0.34901428, 0.03137207, 0.07058716, 1)
-expand_margin_left = 5.0
 anti_aliasing = false
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_705gf"]
@@ -46,11 +46,11 @@ Button/colors/font_hover_color = Color(1, 0.9411765, 0.85882354, 1)
 Button/colors/font_hover_pressed_color = Color(1, 0.9411765, 0.85882354, 1)
 Button/colors/font_outline_color = Color(0.16470589, 0.15294118, 0.1882353, 1)
 Button/colors/font_pressed_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
-Button/colors/icon_disabled_color = Color(1, 1, 1, 0.4)
+Button/colors/icon_disabled_color = Color(1, 1, 1, 0)
 Button/colors/icon_focus_color = Color(1, 0.9411765, 0.85882354, 1)
 Button/colors/icon_hover_color = Color(1, 0.9411765, 0.85882354, 1)
 Button/colors/icon_hover_pressed_color = Color(1, 0.9411765, 0.85882354, 1)
-Button/colors/icon_normal_color = Color(1, 0.9411765, 0.85882354, 1)
+Button/colors/icon_normal_color = Color(1, 0.9411621, 0.8588104, 0.00094560266)
 Button/colors/icon_pressed_color = Color(1, 0.9411765, 0.85882354, 1)
 Button/constants/outline_size = 0
 Button/font_sizes/font_size = 9
