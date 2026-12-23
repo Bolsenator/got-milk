@@ -1,40 +1,17 @@
 [gd_resource type="Theme" format=3 uid="uid://bkeh78fptsoaf"]
 
-[ext_resource type="Texture2D" uid="uid://dr2kykt6h1rix" path="res://ui/buttons/base_button.png" id="1_705gf"]
-[ext_resource type="FontFile" uid="uid://ct68h1075wr1b" path="res://assets/fonts/Logic_Loop.ttf" id="3_ap17h"]
+[ext_resource type="FontFile" uid="uid://cooehyuud1oi7" path="res://ui/theme/fonts/TallymarkMono.ttf" id="1_jvtyi"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_705gf"]
-atlas = ExtResource("1_705gf")
-region = Rect2(118, 0, 59, 33)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jvtyi"]
+draw_center = false
+border_width_bottom = 1
+border_color = Color(0.34901428, 0.03137207, 0.07058716, 1)
+expand_margin_left = 5.0
+anti_aliasing = false
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ap17h"]
-texture = SubResource("AtlasTexture_705gf")
-texture_margin_left = 5.0
-texture_margin_top = 5.0
-texture_margin_right = 5.0
-texture_margin_bottom = 5.0
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_705gf"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_ap17h"]
-atlas = ExtResource("1_705gf")
-region = Rect2(0, 0, 59, 33)
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qdpcs"]
-texture = SubResource("AtlasTexture_ap17h")
-texture_margin_left = 5.0
-texture_margin_top = 5.0
-texture_margin_right = 5.0
-texture_margin_bottom = 5.0
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_dxksr"]
-atlas = ExtResource("1_705gf")
-region = Rect2(59, 0, 59, 33)
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_v1yaa"]
-texture = SubResource("AtlasTexture_dxksr")
-texture_margin_left = 5.0
-texture_margin_top = 5.0
-texture_margin_right = 5.0
-texture_margin_bottom = 5.0
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ap17h"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vuqvt"]
 content_margin_left = 4.0
@@ -60,10 +37,10 @@ expand_margin_bottom = 2.0
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bp0j3"]
 
 [resource]
-default_font = ExtResource("3_ap17h")
-default_font_size = 13
-Button/colors/font_color = Color(1, 0.9411765, 0.85882354, 1)
-Button/colors/font_disabled_color = Color(0.875, 0.875, 0.875, 0.5)
+default_font = ExtResource("1_jvtyi")
+default_font_size = 9
+Button/colors/font_color = Color(0.42352295, 0.4039154, 0.46665955, 1)
+Button/colors/font_disabled_color = Color(0.16470337, 0.15293884, 0.18823242, 1)
 Button/colors/font_focus_color = Color(1, 0.9411765, 0.85882354, 1)
 Button/colors/font_hover_color = Color(1, 0.9411765, 0.85882354, 1)
 Button/colors/font_hover_pressed_color = Color(1, 0.9411765, 0.85882354, 1)
@@ -75,11 +52,11 @@ Button/colors/icon_hover_color = Color(1, 0.9411765, 0.85882354, 1)
 Button/colors/icon_hover_pressed_color = Color(1, 0.9411765, 0.85882354, 1)
 Button/colors/icon_normal_color = Color(1, 0.9411765, 0.85882354, 1)
 Button/colors/icon_pressed_color = Color(1, 0.9411765, 0.85882354, 1)
-Button/constants/outline_size = 2
-Button/font_sizes/font_size = 13
-Button/styles/hover = SubResource("StyleBoxTexture_ap17h")
-Button/styles/normal = SubResource("StyleBoxTexture_qdpcs")
-Button/styles/pressed = SubResource("StyleBoxTexture_v1yaa")
+Button/constants/outline_size = 0
+Button/font_sizes/font_size = 9
+Button/styles/hover = SubResource("StyleBoxFlat_jvtyi")
+Button/styles/normal = SubResource("StyleBoxEmpty_705gf")
+Button/styles/pressed = SubResource("StyleBoxEmpty_ap17h")
 Label/colors/font_color = Color(1, 0.9411765, 0.85882354, 1)
 Label/colors/font_outline_color = Color(0.3372549, 0.12941177, 0.16470589, 0)
 Label/colors/font_shadow_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
