@@ -6,10 +6,6 @@
 [ext_resource type="FontFile" uid="uid://dau0n4ab8j422" path="res://ui/theme/fonts/3x5_Notched_Mono-Regular.ttf" id="3_rqgi2"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rqgi2"]
-content_margin_left = 8.0
-content_margin_top = 8.0
-content_margin_right = 8.0
-content_margin_bottom = 8.0
 draw_center = false
 border_width_left = 1
 border_width_top = 1
@@ -56,6 +52,7 @@ theme_override_constants/margin_bottom = 16
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1402181496]
 layout_mode = 2
+theme_override_constants/separation = 8
 
 [node name="Header" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1495526198]
 layout_mode = 2
@@ -68,25 +65,33 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_rqgi2")
 
-[node name="Body" type="RichTextLabel" parent="MarginContainer/VBoxContainer/PanelContainer" unique_id=2121571127]
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/VBoxContainer/PanelContainer" unique_id=1610124832]
+custom_minimum_size = Vector2(0, 2)
+custom_maximum_size = Vector2(-1, 2)
+layout_mode = 2
+color = Color(0.76862746, 0.30980393, 0.627451, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/PanelContainer" unique_id=1579703089]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="Body" type="RichTextLabel" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer" unique_id=2121571127]
 layout_mode = 2
 theme = ExtResource("1_ydyd3")
 theme_override_colors/default_color = Color(0.6666565, 0.6352844, 0.60391235, 1)
 theme_override_fonts/normal_font = ExtResource("3_rqgi2")
 theme_override_font_sizes/normal_font_size = 6
 bbcode_enabled = true
-text = "Got Milk? — Credits & Third-Party Attributions
-
-The assets listed below are used under their own separate licenses and
+text = "The assets listed below are used under their own separate licenses and
 are NOT covered by the \"All Rights Reserved\" terms in LICENSE.txt — see
 each entry for what's actually permitted.
 
 Pixel Art — VEXED (https://v3x3d.itch.io/)
 ---------------------------------------------
-Used and modified (recolored and edited to varying degrees) under the
-pack'sstated terms on the creator's itch.io art pack pages, retrieved
-September 2026: \"These assets can be used in commercial projects, and
-edited. Credit is appreciated.\"
+Used and modified (recolored and edited to varying degrees) under the pack's stated terms on the creator's itch.io art pack pages, retrieved September 2026: \"These assets can be used in commercial projects, and edited. Credit is appreciated.\"
 
 Assets used:
 - \"Demonic Dungeon\" (base pack)

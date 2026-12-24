@@ -13,6 +13,31 @@ anti_aliasing = false
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ap17h"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2d0lf"]
+content_margin_top = 4.0
+content_margin_bottom = 4.0
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_twsdw"]
+content_margin_top = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(1, 0.9411765, 0.85882354, 1)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hfqo3"]
+content_margin_top = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(1, 0.9411765, 0.85882354, 1)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xwmn8"]
+content_margin_left = 2.0
+content_margin_top = 0.0
+content_margin_right = 2.0
+content_margin_bottom = 0.0
+bg_color = Color(0.42352942, 0.40392157, 0.46666667, 1)
+anti_aliasing = false
+
 [resource]
 default_font = ExtResource("1_jvtyi")
 default_font_size = 9
@@ -49,3 +74,8 @@ TooltipLabel/constants/shadow_offset_x = 1
 TooltipLabel/constants/shadow_offset_y = 1
 TooltipLabel/constants/shadow_outline_size = 1
 TooltipLabel/font_sizes/font_size = 20
+VScrollBar/styles/grabber = SubResource("StyleBoxFlat_2d0lf")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxFlat_twsdw")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxFlat_hfqo3")
+VScrollBar/styles/scroll = SubResource("StyleBoxFlat_xwmn8")
+VScrollBar/styles/scroll_focus = SubResource("StyleBoxFlat_xwmn8")

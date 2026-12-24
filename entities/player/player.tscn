@@ -33,7 +33,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_wvtmh")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 5.0
 }]
@@ -63,6 +63,7 @@ sprite_frames = SubResource("SpriteFrames_fkugw")
 animation = &"idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=779432917]
+visible = false
 position = Vector2(-3, 3)
 shape = SubResource("CapsuleShape2D_abrql")
 
