@@ -13,29 +13,6 @@ anti_aliasing = false
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ap17h"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vuqvt"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-bg_color = Color(1, 1, 1, 0.75)
-draw_center = false
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-corner_radius_top_left = 3
-corner_radius_top_right = 3
-corner_radius_bottom_right = 3
-corner_radius_bottom_left = 3
-corner_detail = 5
-expand_margin_left = 2.0
-expand_margin_top = 2.0
-expand_margin_right = 2.0
-expand_margin_bottom = 2.0
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bp0j3"]
-
 [resource]
 default_font = ExtResource("1_jvtyi")
 default_font_size = 9
@@ -59,15 +36,15 @@ Button/styles/normal = SubResource("StyleBoxEmpty_705gf")
 Button/styles/pressed = SubResource("StyleBoxEmpty_ap17h")
 Label/colors/font_color = Color(1, 0.9411765, 0.85882354, 1)
 Label/colors/font_outline_color = Color(0.3372549, 0.12941177, 0.16470589, 0)
-Label/colors/font_shadow_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
+Label/colors/font_shadow_color = Color(0.34901428, 0.03137207, 0.07058716, 1)
 Label/constants/line_spacing = 0
 Label/constants/outline_size = 0
-Label/constants/shadow_offset_x = 2
-Label/constants/shadow_offset_y = 2
-Label/constants/shadow_outline_size = 2
-Label/font_sizes/font_size = 13
-Label/styles/focus = SubResource("StyleBoxFlat_vuqvt")
-Label/styles/normal = SubResource("StyleBoxEmpty_bp0j3")
+Label/constants/shadow_offset_x = 1
+Label/constants/shadow_offset_y = 1
+Label/constants/shadow_outline_size = 0
+Label/font_sizes/font_size = 9
+Label/styles/focus = null
+Label/styles/normal = null
 TooltipLabel/constants/shadow_offset_x = 1
 TooltipLabel/constants/shadow_offset_y = 1
 TooltipLabel/constants/shadow_outline_size = 1

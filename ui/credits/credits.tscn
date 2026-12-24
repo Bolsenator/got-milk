@@ -2,6 +2,21 @@
 
 [ext_resource type="Script" uid="uid://ccb8uyo8th4su" path="res://ui/credits/credits.gd" id="1_2n5wy"]
 [ext_resource type="Theme" uid="uid://bkeh78fptsoaf" path="res://ui/theme/ui_theme.tres" id="1_ydyd3"]
+[ext_resource type="Texture2D" uid="uid://c2uwuhj65pphf" path="res://ui/buttons/selection_diamond.png" id="3_nnsry"]
+[ext_resource type="FontFile" uid="uid://dau0n4ab8j422" path="res://ui/theme/fonts/3x5_Notched_Mono-Regular.ttf" id="3_rqgi2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rqgi2"]
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+draw_center = false
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.42352295, 0.4039154, 0.46665955, 1)
+anti_aliasing = false
 
 [node name="Credits" type="Control" unique_id=834094622]
 layout_mode = 3
@@ -21,19 +36,44 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.003921569, 0.019607844, 0.09803922, 1)
 
-[node name="Label" type="RichTextLabel" parent="." unique_id=2121571127]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=898078590]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.49300003
+anchors_preset = 8
+anchor_left = 0.5
 anchor_top = 0.5
-anchor_right = 0.49300003
-anchor_bottom = 1.0
-offset_left = -723.56006
-offset_top = -330.0
-offset_right = 725.43994
-offset_bottom = -54.0
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -240.0
+offset_top = -135.0
+offset_right = 241.0
+offset_bottom = 136.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1402181496]
+layout_mode = 2
+
+[node name="Header" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1495526198]
+layout_mode = 2
 theme = ExtResource("1_ydyd3")
-theme_override_font_sizes/normal_font_size = 30
+text = "GOT MILK? — CREDITS & THIRD-PARTY ATTRIBUTIONS"
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer/VBoxContainer" unique_id=1036088387]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_rqgi2")
+
+[node name="Body" type="RichTextLabel" parent="MarginContainer/VBoxContainer/PanelContainer" unique_id=2121571127]
+layout_mode = 2
+theme = ExtResource("1_ydyd3")
+theme_override_colors/default_color = Color(0.6666565, 0.6352844, 0.60391235, 1)
+theme_override_fonts/normal_font = ExtResource("3_rqgi2")
+theme_override_font_sizes/normal_font_size = 6
 bbcode_enabled = true
 text = "Got Milk? — Credits & Third-Party Attributions
 
@@ -88,19 +128,12 @@ Full contributor list & license text:
 https://github.com/godotengine/godot/blob/master/COPYRIGHT.txt
 "
 
-[node name="MainMenuButton" type="Button" parent="." unique_id=424907275]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -897.0
-offset_top = -496.0
-offset_right = -806.0
-offset_bottom = -462.0
-scale = Vector2(4, 4)
+[node name="MainMenuButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=424907275]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
 theme = ExtResource("1_ydyd3")
 text = "MAIN MENU"
+icon = ExtResource("3_nnsry")
 
-[connection signal="pressed" from="MainMenuButton" to="." method="_on_main_menu_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/MainMenuButton" to="." method="_on_main_menu_button_pressed"]
