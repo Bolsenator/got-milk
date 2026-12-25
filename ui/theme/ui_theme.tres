@@ -1,6 +1,34 @@
 [gd_resource type="Theme" format=3 uid="uid://bkeh78fptsoaf"]
 
+[ext_resource type="FontFile" uid="uid://dau0n4ab8j422" path="res://ui/theme/fonts/3x5_Notched_Mono-Regular.ttf" id="1_705gf"]
 [ext_resource type="FontFile" uid="uid://cooehyuud1oi7" path="res://ui/theme/fonts/TallymarkMono.ttf" id="1_jvtyi"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ap17h"]
+draw_center = false
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 0.9411765, 0.85882354, 1)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qdpcs"]
+draw_center = false
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.42352942, 0.40392157, 0.46666667, 1)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dxksr"]
+bg_color = Color(1, 0.9411765, 0.85882354, 0.078431375)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
+anti_aliasing = false
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jvtyi"]
 content_margin_left = -200.0
@@ -12,6 +40,41 @@ anti_aliasing = false
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_705gf"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ap17h"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_705gf"]
+draw_center = false
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 0.9411765, 0.85882354, 1)
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nb527"]
+bg_color = Color(1, 0.9411765, 0.85882354, 0.19607843)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v1yaa"]
+draw_center = false
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.42352295, 0.4039154, 0.46665955, 1)
+anti_aliasing = false
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2d0lf"]
 content_margin_top = 4.0
@@ -41,6 +104,18 @@ anti_aliasing = false
 [resource]
 default_font = ExtResource("1_jvtyi")
 default_font_size = 9
+BackButton/base_type = &"Button"
+BackButton/colors/icon_disabled_color = Color(0.16470589, 0.15294118, 0.1882353, 1)
+BackButton/colors/icon_focus_color = Color(1, 0.9411765, 0.85882354, 1)
+BackButton/colors/icon_hover_color = Color(1, 0.9411765, 0.85882354, 1)
+BackButton/colors/icon_hover_pressed_color = Color(1, 0.9411765, 0.85882354, 1)
+BackButton/colors/icon_normal_color = Color(0.42352942, 0.40392157, 0.46666667, 1)
+BackButton/colors/icon_pressed_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
+BackButton/styles/focus = SubResource("StyleBoxFlat_ap17h")
+BackButton/styles/hover = SubResource("StyleBoxFlat_ap17h")
+BackButton/styles/hover_pressed = SubResource("StyleBoxFlat_ap17h")
+BackButton/styles/normal = SubResource("StyleBoxFlat_qdpcs")
+BackButton/styles/pressed = SubResource("StyleBoxFlat_dxksr")
 Button/colors/font_color = Color(0.42352295, 0.4039154, 0.46665955, 1)
 Button/colors/font_disabled_color = Color(0.16470337, 0.15293884, 0.18823242, 1)
 Button/colors/font_focus_color = Color(1, 0.9411765, 0.85882354, 1)
@@ -59,17 +134,30 @@ Button/font_sizes/font_size = 9
 Button/styles/hover = SubResource("StyleBoxFlat_jvtyi")
 Button/styles/normal = SubResource("StyleBoxEmpty_705gf")
 Button/styles/pressed = SubResource("StyleBoxEmpty_ap17h")
-Label/colors/font_color = Color(1, 0.9411765, 0.85882354, 1)
-Label/colors/font_outline_color = Color(0.3372549, 0.12941177, 0.16470589, 0)
-Label/colors/font_shadow_color = Color(0.34901428, 0.03137207, 0.07058716, 1)
+HeaderLabel/base_type = &"Label"
+HeaderLabel/colors/font_color = Color(1, 0.9411765, 0.85882354, 1)
+HeaderLabel/colors/font_shadow_color = Color(0.34901962, 0.03137255, 0.07058824, 1)
+HeaderLabel/constants/shadow_offset_x = 1
+HeaderLabel/constants/shadow_offset_y = 1
+HeaderLabel/constants/shadow_outline_size = 1
+HeaderLabel/font_sizes/font_size = 9
+HeaderLabel/fonts/font = ExtResource("1_jvtyi")
+Label/colors/font_color = Color(0.42352942, 0.40392157, 0.46666667, 1)
 Label/constants/line_spacing = 0
 Label/constants/outline_size = 0
 Label/constants/shadow_offset_x = 1
 Label/constants/shadow_offset_y = 1
 Label/constants/shadow_outline_size = 0
-Label/font_sizes/font_size = 9
+Label/font_sizes/font_size = 6
+Label/fonts/font = ExtResource("1_705gf")
 Label/styles/focus = null
 Label/styles/normal = null
+PanelButton/base_type = &"Button"
+PanelButton/styles/focus = SubResource("StyleBoxFlat_705gf")
+PanelButton/styles/hover = SubResource("StyleBoxFlat_705gf")
+PanelButton/styles/hover_pressed = SubResource("StyleBoxFlat_705gf")
+PanelButton/styles/pressed = SubResource("StyleBoxFlat_nb527")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_v1yaa")
 TooltipLabel/constants/shadow_offset_x = 1
 TooltipLabel/constants/shadow_offset_y = 1
 TooltipLabel/constants/shadow_outline_size = 1
