@@ -37,6 +37,7 @@ func _ready() -> void:
 	player.player_died.connect(_on_game_over)
 	ui.level_up_ui.apply_upgrade.connect(_on_apply_upgrade)
 	ui.pause_ui.close_pause_menu.connect(_on_close_pause_menu)
+	ui.hud_ui.pause_button_pressed.connect(_on_pause_button_pressed)
 	pause_controller.game_paused.connect(_on_game_paused)
 	pause_controller.game_resumed.connect(_on_game_resumed)
 	enemy_spawner.enemy_died.connect(_on_enemy_died)
@@ -122,6 +123,9 @@ func _on_minion_crit_landed(enemy_position: Vector2) -> void:
 	var crit_indicator: Node2D = crit_indicator_scene.instantiate()
 	crit_indicator.global_position = enemy_position
 	add_child(crit_indicator)
+
+func _on_pause_button_pressed() -> void:
+	pause_controller.toggle_pause(pause_controller.PauseReason.MANUAL)
 
 func _on_game_paused() -> void:
 	ui.show_pause_ui()

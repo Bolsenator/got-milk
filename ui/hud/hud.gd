@@ -1,9 +1,9 @@
 extends Control
 
-@onready var exp_bar_ui: TextureProgressBar = $ExpBar
-@onready var time_elapsed_ui: Label = $TimeElapsed
-@onready var player_level: Label = $PlayerLevel
-@onready var upgrades_display: HBoxContainer = $UpgradesDisplay
+@onready var exp_bar_ui: ProgressBar = $VBoxContainer/PanelContainer/HBoxContainer/PanelContainer/ExpBar
+@onready var time_elapsed_ui: Label = $VBoxContainer/PanelContainer/HBoxContainer/TimeElapsed
+@onready var player_level: Label = $VBoxContainer/PanelContainer/HBoxContainer/PlayerLevel
+@onready var upgrades_display: HBoxContainer = $VBoxContainer/UpgradesDisplay
 @onready var offscreen_indicators_container: Node2D = $OffscreenIndicatorsContainer
 
 var _holding_full_exp: bool = false
@@ -11,13 +11,15 @@ var offscreen_indicator_scene: PackedScene = preload("uid://bgq5so1jkvful")
 var upgrade_widget_scene: PackedScene = preload("uid://n2d0gi6ngryu")
 var active_upgrade_widgets: Dictionary
 
+signal pause_button_pressed()
+
 func _ready() -> void:
 	var player: CharacterBody2D = get_tree().get_first_node_in_group("player")
 	player.exp_changed.connect(_on_exp_changed)
 	player.level_up.connect(_on_level_up)
 	exp_bar_ui.max_value = player.max_exp
 	exp_bar_ui.value = player.current_exp
-	player_level.text = "Lvl " + str(player.player_level)
+	player_level.text = "LVL " + str(player.player_level)
 
 func _on_exp_changed(new_exp: float, max_exp: float) -> void:
 	if _holding_full_exp:
@@ -25,7 +27,7 @@ func _on_exp_changed(new_exp: float, max_exp: float) -> void:
 	_set_exp_bar_values(new_exp, max_exp)
 
 func _on_level_up(new_player_level: int) -> void:
-	player_level.text = "Lvl " + str(new_player_level)
+	player_level.text = "LVL " + str(new_player_level)
 	
 	# Hold exp bar at full while in the level up screen
 	_set_exp_bar_values(exp_bar_ui.max_value, exp_bar_ui.max_value)
@@ -58,3 +60,6 @@ func create_offscreen_indicator(entity: Node, texture: Texture2D) -> void:
 	var new_indicator: Node2D = offscreen_indicator_scene.instantiate()
 	offscreen_indicators_container.add_child(new_indicator)
 	new_indicator.initialize(entity, texture)
+
+func _on_pause_button_pressed() -> void:
+	pause_button_pressed.emit()
