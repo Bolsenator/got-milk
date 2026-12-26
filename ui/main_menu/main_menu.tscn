@@ -2,9 +2,8 @@
 
 [ext_resource type="Theme" uid="uid://bkeh78fptsoaf" path="res://ui/theme/ui_theme.tres" id="1_mu8pm"]
 [ext_resource type="Script" uid="uid://b20kprhxam1mf" path="res://ui/main_menu/main_menu.gd" id="2_omy8q"]
-[ext_resource type="Texture2D" uid="uid://geigxbgft0yw" path="res://ui/main_menu/title_screen_non_glitch_parts.png" id="3_3c04x"]
 [ext_resource type="Shader" uid="uid://bq6nt8blopmcy" path="res://shaders/pixel_glitch.gdshader" id="3_joh67"]
-[ext_resource type="Texture2D" uid="uid://cbpuu5ieod1rt" path="res://ui/main_menu/title_screen_glitch_parts.png" id="5_joh67"]
+[ext_resource type="Texture2D" uid="uid://cednf4dox6rm1" path="res://ui/main_menu/title_screen_foreground.png" id="4_joh67"]
 [ext_resource type="Texture2D" uid="uid://c2uwuhj65pphf" path="res://ui/buttons/selection_diamond.png" id="6_joh67"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_3c04x"]
@@ -34,26 +33,10 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.003921569, 0.019607844, 0.09803922, 1)
 
-[node name="TitleScreenGlitch" type="TextureRect" parent="." unique_id=186061891]
+[node name="Title" type="TextureRect" parent="." unique_id=186061891]
 material = SubResource("ShaderMaterial_3c04x")
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -27.0
-offset_top = -99.0
-offset_right = 170.0
-offset_bottom = 101.0
-grow_horizontal = 2
-grow_vertical = 2
-texture = ExtResource("5_joh67")
-stretch_mode = 4
-
-[node name="TitleScreenStatic" type="TextureRect" parent="." unique_id=676198976]
-layout_mode = 1
-anchors_preset = -1
+anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -64,8 +47,7 @@ offset_right = 240.0
 offset_bottom = 135.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("3_3c04x")
-stretch_mode = 4
+texture = ExtResource("4_joh67")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=937288464]
 layout_mode = 1

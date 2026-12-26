@@ -48,6 +48,7 @@ theme_override_constants/separation = 8
 
 [node name="HBoxContainer" type="HBoxContainer" parent="ColorRect/MarginContainer/VBoxContainer" unique_id=159253309]
 layout_mode = 2
+theme_override_constants/separation = 8
 
 [node name="BackButton" type="Button" parent="ColorRect/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1887732308]
 layout_mode = 2
@@ -56,6 +57,8 @@ icon = ExtResource("2_gmvaf")
 
 [node name="Header" type="VBoxContainer" parent="ColorRect/MarginContainer/VBoxContainer/HBoxContainer" unique_id=32356487]
 layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
 
 [node name="Header" type="Label" parent="ColorRect/MarginContainer/VBoxContainer/HBoxContainer/Header" unique_id=626736172]
 layout_mode = 2
@@ -70,6 +73,7 @@ text = "CHOOSE A CRYPT, PURCHASE UPGRADES, SET YOUR LOADOUT, THEN DESCEND"
 
 [node name="GridContainer" type="GridContainer" parent="ColorRect/MarginContainer/VBoxContainer" unique_id=1213612837]
 layout_mode = 2
+size_flags_vertical = 3
 theme_override_constants/h_separation = 8
 columns = 2
 
@@ -209,7 +213,14 @@ text = "COMING SOON"
 layout_mode = 2
 theme_type_variation = &"PanelButton"
 
-[node name="DescendButton" type="Button" parent="ColorRect/MarginContainer/VBoxContainer" unique_id=941560746]
+[node name="MarginContainer" type="MarginContainer" parent="ColorRect/MarginContainer/VBoxContainer" unique_id=1211226261]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 8
+
+[node name="DescendButton" type="Button" parent="ColorRect/MarginContainer/VBoxContainer/MarginContainer" unique_id=941560746]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
@@ -217,4 +228,4 @@ text = "DESCEND"
 icon = ExtResource("3_3w1ge")
 
 [connection signal="pressed" from="ColorRect/MarginContainer/VBoxContainer/HBoxContainer/BackButton" to="." method="_on_back_button_pressed"]
-[connection signal="pressed" from="ColorRect/MarginContainer/VBoxContainer/DescendButton" to="." method="_on_descend_pressed"]
+[connection signal="pressed" from="ColorRect/MarginContainer/VBoxContainer/MarginContainer/DescendButton" to="." method="_on_descend_pressed"]

@@ -26,7 +26,7 @@ func register_level_signals(node: Node) -> void:
 	node.quit.connect(on_quit_game)
 
 func register_credits_signals(credits: Control) -> void:
-	credits.main_menu_pressed.connect(on_load_main_menu)
+	credits.back_button_pressed.connect(on_load_main_menu)
 
 func on_load_run_overview() -> void:
 	get_tree().change_scene_to_file(run_overview_scene)

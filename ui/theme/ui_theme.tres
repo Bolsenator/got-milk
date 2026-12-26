@@ -22,7 +22,7 @@ border_color = Color(0.42352942, 0.40392157, 0.46666667, 1)
 anti_aliasing = false
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dxksr"]
-bg_color = Color(1, 0.9411765, 0.85882354, 0.078431375)
+bg_color = Color(1, 0.9411765, 0.85882354, 0.19607843)
 border_width_left = 1
 border_width_top = 1
 border_width_right = 1
