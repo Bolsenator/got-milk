@@ -34,7 +34,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_3skji")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -43,7 +43,6 @@ animations = [{
 radius = 16.974247
 
 [node name="ExpSmall" unique_id=1016837983 instance=ExtResource("1_oc3d4")]
-scale = Vector2(4, 4)
 
 [node name="AnimatedSprite2D" parent="." index="0" unique_id=2127984579]
 sprite_frames = SubResource("SpriteFrames_dcsx4")

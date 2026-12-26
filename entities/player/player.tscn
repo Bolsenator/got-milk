@@ -39,8 +39,8 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_abrql"]
-radius = 13.0
-height = 56.0
+radius = 8.0
+height = 16.0
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7thud"]
 atlas = ExtResource("3_qiwj3")
@@ -58,21 +58,17 @@ script = ExtResource("2_abrql")
 base_stat_block = ExtResource("2_bectd")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=364964120]
-scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_fkugw")
 animation = &"idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=779432917]
-visible = false
-position = Vector2(-3, 3)
 shape = SubResource("CapsuleShape2D_abrql")
 
 [node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=406155924]
-offset_left = -48.0
-offset_top = 40.0
-offset_right = -24.0
-offset_bottom = 43.0
-scale = Vector2(4, 4)
+offset_left = -12.0
+offset_top = 10.0
+offset_right = 12.0
+offset_bottom = 13.0
 texture_under = SubResource("AtlasTexture_7thud")
 texture_progress = SubResource("AtlasTexture_a1qjk")
 

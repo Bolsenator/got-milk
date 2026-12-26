@@ -28,21 +28,28 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_4mvrh")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 5.0
 }]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_tmprf"]
+radius = 6.0
+height = 16.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yt4gc"]
+radius = 6.0
+height = 16.0
 
 [node name="Devil" unique_id=1000233962 instance=ExtResource("1_lqgxb")]
 script = ExtResource("2_0jay7")
 
 [node name="AnimatedSprite2D" parent="." index="0" unique_id=833127862]
 sprite_frames = SubResource("SpriteFrames_q628s")
-animation = &"idle"
 frame_progress = 0.51571506
 
 [node name="CollisionShape2D" parent="." index="1" unique_id=166876237]
-position = Vector2(2, 2)
+shape = SubResource("CapsuleShape2D_tmprf")
 
 [node name="CollisionShape2D" parent="Area2D" parent_id_path=PackedInt32Array(1455277756) index="0" unique_id=1203879583]
-position = Vector2(2, 2)
+shape = SubResource("CapsuleShape2D_yt4gc")

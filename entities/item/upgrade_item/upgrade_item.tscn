@@ -5,7 +5,6 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5r220"]
 
 [node name="UpgradeItem" type="Area2D" unique_id=1840333002 groups=["upgrade_item"]]
-scale = Vector2(4, 4)
 collision_layer = 4
 collision_mask = 2
 script = ExtResource("1_045ek")

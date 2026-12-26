@@ -28,14 +28,18 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_jbnvy")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 5.0
 }]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_i01kx"]
+radius = 5.0
+height = 16.0
+
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pbot2"]
-radius = 19.0
-height = 58.0
+radius = 5.0
+height = 16.0
 
 [node name="GreenSlime" unique_id=1000233962 instance=ExtResource("1_i01kx")]
 script = ExtResource("2_1bcmx")
@@ -44,10 +48,9 @@ script = ExtResource("2_1bcmx")
 sprite_frames = SubResource("SpriteFrames_644vc")
 
 [node name="CollisionShape2D" parent="." index="1" unique_id=166876237]
-position = Vector2(0, 1)
 rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_i01kx")
 
 [node name="CollisionShape2D" parent="Area2D" parent_id_path=PackedInt32Array(1455277756) index="0" unique_id=1203879583]
-position = Vector2(0, 1)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_pbot2")

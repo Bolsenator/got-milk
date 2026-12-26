@@ -38,6 +38,7 @@ wave_set = ExtResource("15_0gefm")
 y_sort_enabled = true
 
 [node name="Player" parent="YSortContainer" unique_id=772233312 instance=ExtResource("2_jjmkw")]
+position = Vector2(-10, -59)
 
 [node name="Camera2D" type="Camera2D" parent="YSortContainer/Player" unique_id=975340226]
 drag_horizontal_enabled = true

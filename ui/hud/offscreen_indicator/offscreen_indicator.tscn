@@ -5,7 +5,6 @@
 [ext_resource type="Texture2D" uid="uid://dng8x11eh8f5e" path="res://ui/hud/offscreen_indicator/question_mark.png" id="3_mdryl"]
 
 [node name="OffscreenIndicator" type="Node2D" unique_id=858992675]
-scale = Vector2(4, 4)
 script = ExtResource("1_21enq")
 
 [node name="EntitySprite" type="Sprite2D" parent="." unique_id=189747340]

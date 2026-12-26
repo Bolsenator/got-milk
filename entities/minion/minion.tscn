@@ -58,19 +58,19 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_s0oyo"]
-radius = 19.0
-height = 68.0
+radius = 6.0
+height = 16.0
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_awkh2"]
-radius = 31.042948
-height = 85.99002
+radius = 9.38103
+height = 25.05003
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_6srdf"]
-radius = 75.0
-height = 150.0
+radius = 6.0
+height = 16.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_18omj"]
-radius = 502.0249
+radius = 129.00388
 
 [sub_resource type="Animation" id="Animation_bnrvb"]
 length = 0.001
@@ -129,17 +129,16 @@ _data = {
 [node name="Minion" type="CharacterBody2D" unique_id=1000233962 groups=["minion"]]
 process_mode = 1
 collision_layer = 8
+motion_mode = 1
 script = ExtResource("1_syyib")
 base_stat_block = ExtResource("2_ai3kx")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=833127862]
-scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_rdpfw")
 animation = &"attack"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=166876237]
 visible = false
-position = Vector2(0, 4)
 shape = SubResource("CapsuleShape2D_s0oyo")
 
 [node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=1281531770]
@@ -153,8 +152,7 @@ collision_layer = 8
 collision_mask = 16
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1411372292]
-visible = false
-position = Vector2(16, -4)
+position = Vector2(4, -2)
 rotation = -0.4712389
 shape = SubResource("CapsuleShape2D_awkh2")
 
@@ -163,7 +161,6 @@ collision_layer = 32
 collision_mask = 32
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MinionToMinionHitbox" unique_id=297053201]
-position = Vector2(0, 4)
 shape = SubResource("CapsuleShape2D_6srdf")
 
 [node name="AggroRange" type="Area2D" parent="." unique_id=529049262]
@@ -171,7 +168,6 @@ collision_layer = 8
 collision_mask = 16
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AggroRange" unique_id=1720110078]
-visible = false
 shape = SubResource("CircleShape2D_18omj")
 
 [node name="AttackSound" type="AudioStreamPlayer" parent="." unique_id=920829732]
@@ -186,11 +182,10 @@ volume_db = -35.0
 
 [node name="AttackCooldownBar" type="TextureProgressBar" parent="." unique_id=585256459]
 self_modulate = Color(1, 1, 1, 0.9677419)
-offset_left = -24.0
-offset_top = 38.0
-offset_right = -12.0
-offset_bottom = 40.0
-scale = Vector2(4, 4)
+offset_left = -6.0
+offset_top = 10.0
+offset_right = 6.0
+offset_bottom = 12.0
 step = 0.0
 texture_under = ExtResource("6_bnrvb")
 texture_progress = ExtResource("7_ai3kx")

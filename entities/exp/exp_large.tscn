@@ -34,7 +34,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_2ifti")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -43,7 +43,6 @@ animations = [{
 radius = 19.275959
 
 [node name="ExpLarge" unique_id=1016837983 instance=ExtResource("1_s5l5f")]
-scale = Vector2(4, 4)
 
 [node name="AnimatedSprite2D" parent="." index="0" unique_id=2127984579]
 sprite_frames = SubResource("SpriteFrames_dgcuf")

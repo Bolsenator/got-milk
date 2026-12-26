@@ -16,7 +16,7 @@ var player: CharacterBody2D
 var target_enemy: CharacterBody2D = null
 
 var current_target_position: Vector2
-var max_distance_squared_to_target: float = 256.0 # Squared in advance for distance_to calculations
+var max_distance_squared_to_target: float = 64.0 # Squared in advance for distance_to calculations
 
 @export var base_stat_block: BaseStatBlock
 var stats: StatBlock = StatBlock.new()
@@ -24,11 +24,11 @@ var stats: StatBlock = StatBlock.new()
 var minion_movement_speed: float
 
 var multi_attack_cooldown_multiplier: float = 1.0 # This is currently coded as a speed multiplier. Adjust this if implemented in the statblock
-var soft_leash_radius: float = 300.0
-var hard_leash_radius: float = 800.0
+var soft_leash_radius: float = 75.0
+var hard_leash_radius: float = 200.0
 var deceleration: float = 2.0
-var minion_to_minion_repulsion_speed: float = 25.0
-var attack_cushion: float = 16 # Prevents sprite from going crazy when right on enemy
+var minion_to_minion_repulsion_speed: float = 6.0
+var attack_cushion: float = 4 # Prevents sprite from going crazy when right on enemy
 var cooldown_timer: float = 0.0
 var is_attacking: bool = false
 var is_on_cooldown: bool = false

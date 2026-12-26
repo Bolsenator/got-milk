@@ -18,7 +18,7 @@ metadata/_custom_type_script = "uid://debb2rmdeffnj"
 [sub_resource type="Resource" id="Resource_44gjc"]
 script = ExtResource("1_ols3f")
 stat = 9
-initial_value = 325.0
+initial_value = 80.0
 metadata/_custom_type_script = "uid://debb2rmdeffnj"
 
 [sub_resource type="Resource" id="Resource_voidl"]

@@ -28,22 +28,31 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ybrqt")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 5.0
 }]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_tnor4"]
+radius = 7.0
+height = 14.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_22gw8"]
+radius = 7.0
+height = 14.0
 
 [node name="Beholder" unique_id=1000233962 instance=ExtResource("1_6ewax")]
 script = ExtResource("2_85xol")
 
 [node name="AnimatedSprite2D" parent="." index="0" unique_id=833127862]
 sprite_frames = SubResource("SpriteFrames_h1f6x")
-animation = &"idle"
 frame = 1
 frame_progress = 0.73486197
 
 [node name="CollisionShape2D" parent="." index="1" unique_id=166876237]
-position = Vector2(0, 3)
+position = Vector2(0, 2)
+shape = SubResource("CapsuleShape2D_tnor4")
 
 [node name="CollisionShape2D" parent="Area2D" parent_id_path=PackedInt32Array(1455277756) index="0" unique_id=1203879583]
-position = Vector2(0, 3)
+position = Vector2(0, 2)
+shape = SubResource("CapsuleShape2D_22gw8")

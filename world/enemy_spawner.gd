@@ -6,8 +6,8 @@ extends Node
 @export_flags_2d_physics var spawn_collision_mask: int # collision layers to check against when spawning enemy
 
 # Spawn and despawn values
-var spawn_distance_min: float = 900.0 # distance from player
-var spawn_distance_max: float = 1200.0 # distance from player
+var spawn_distance_min: float = 225.0 # distance from player
+var spawn_distance_max: float = 300.0 # distance from player
 var despawn_threshold_ms: int = 30000 # 30 seconds before attempting to despawn an enemy
 
 # These must be initialized from the parent node which has this data

@@ -28,22 +28,31 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_6spi8")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 5.0
 }]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hqd63"]
+radius = 5.0
+height = 16.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8g6rw"]
+radius = 5.0
+height = 16.0
 
 [node name="Bat" unique_id=1000233962 instance=ExtResource("1_xm8cs")]
 script = ExtResource("2_046rg")
 
 [node name="AnimatedSprite2D" parent="." index="0" unique_id=833127862]
 sprite_frames = SubResource("SpriteFrames_qhdhx")
-animation = &"idle"
 
 [node name="CollisionShape2D" parent="." index="1" unique_id=166876237]
-position = Vector2(2, 0)
+position = Vector2(1, 0)
 rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_hqd63")
 
 [node name="CollisionShape2D" parent="Area2D" parent_id_path=PackedInt32Array(1455277756) index="0" unique_id=1203879583]
-position = Vector2(2, 0)
+position = Vector2(1, 0)
 rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_8g6rw")
