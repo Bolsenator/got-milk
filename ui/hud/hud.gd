@@ -3,7 +3,7 @@ extends Control
 @onready var exp_bar_ui: ProgressBar = $VBoxContainer/PanelContainer/HBoxContainer/PanelContainer/ExpBar
 @onready var time_elapsed_ui: Label = $VBoxContainer/PanelContainer/HBoxContainer/TimeElapsed
 @onready var player_level: Label = $VBoxContainer/PanelContainer/HBoxContainer/PlayerLevel
-@onready var upgrades_display: HBoxContainer = $VBoxContainer/UpgradesDisplay
+@onready var upgrades_display: HBoxContainer = $VBoxContainer/MarginContainer/HBoxContainer/UpgradeCounts
 @onready var offscreen_indicators_container: Node2D = $OffscreenIndicatorsContainer
 
 var _holding_full_exp: bool = false
@@ -52,7 +52,8 @@ func update_upgrades_display(upgrade: UpgradeDefinition, count: int) -> void:
 	if !active_upgrade_widgets.has(stat):
 		var new_widget: Control = upgrade_widget_scene.instantiate()
 		upgrades_display.add_child(new_widget)
-		new_widget.texture_rect.texture = upgrade.icon
+		new_widget.upgrade_icon.texture = upgrade.icon
+		new_widget.set_border_color(upgrade.target)
 		active_upgrade_widgets[stat] = new_widget
 	active_upgrade_widgets[stat].update_display(upgrade, count)
 

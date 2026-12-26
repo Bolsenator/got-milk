@@ -36,6 +36,15 @@ border_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
 expand_margin_top = 1.0
 anti_aliasing = false
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o2lis"]
+bg_color = Color(0.003921569, 0.019607844, 0.09803922, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.42352295, 0.4039154, 0.46665955, 1)
+anti_aliasing = false
+
 [node name="HUD" type="Control" unique_id=2085557247]
 process_mode = 1
 layout_mode = 3
@@ -54,7 +63,7 @@ script = ExtResource("1_276te")
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
-offset_bottom = 80.0
+offset_bottom = 85.0
 grow_horizontal = 2
 
 [node name="PanelContainer" type="PanelContainer" parent="VBoxContainer" unique_id=1812396730]
@@ -91,21 +100,30 @@ layout_mode = 2
 theme_type_variation = &"HeaderLabel"
 metadata/_edit_use_anchors_ = true
 
-[node name="UpgradesDisplay" type="HBoxContainer" parent="VBoxContainer" unique_id=1070166868]
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer" unique_id=1433025790]
+layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_right = 4
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/MarginContainer" unique_id=1070166868]
 process_mode = 3
-custom_minimum_size = Vector2(96, 64)
 layout_mode = 2
 
-[node name="PauseButton" type="Button" parent="VBoxContainer/UpgradesDisplay" unique_id=836336845]
+[node name="PauseButton" type="Button" parent="VBoxContainer/MarginContainer/HBoxContainer" unique_id=836336845]
 layout_mode = 2
-size_flags_vertical = 5
+size_flags_vertical = 0
 theme_type_variation = &"BackButton"
 icon = ExtResource("3_w75iv")
 
-[node name="MinionCounts" type="HBoxContainer" parent="VBoxContainer/UpgradesDisplay" unique_id=864103404]
+[node name="MinionCounts" type="PanelContainer" parent="VBoxContainer/MarginContainer/HBoxContainer" unique_id=2002066395]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_o2lis")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/MarginContainer/HBoxContainer/MinionCounts" unique_id=1237928887]
 layout_mode = 2
 
-[node name="UpgradeCounts" type="HBoxContainer" parent="VBoxContainer/UpgradesDisplay" unique_id=714863660]
+[node name="UpgradeCounts" type="HBoxContainer" parent="VBoxContainer/MarginContainer/HBoxContainer" unique_id=714863660]
 layout_mode = 2
 
-[connection signal="pressed" from="VBoxContainer/UpgradesDisplay/PauseButton" to="." method="_on_pause_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/MarginContainer/HBoxContainer/PauseButton" to="." method="_on_pause_button_pressed"]

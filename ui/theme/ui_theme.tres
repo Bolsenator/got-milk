@@ -41,6 +41,24 @@ anti_aliasing = false
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ap17h"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jo7jg"]
+content_margin_left = 2.0
+content_margin_top = 2.0
+bg_color = Color(0.003921569, 0.019607844, 0.09803922, 1)
+border_width_left = 1
+border_width_top = 1
+border_color = Color(0.011764706, 0.34509805, 0.25490198, 1)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ss5w1"]
+bg_color = Color(0.003921569, 0.019607844, 0.09803922, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.011764706, 0.34509805, 0.25490198, 1)
+anti_aliasing = false
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_705gf"]
 draw_center = false
 border_width_left = 1
@@ -74,6 +92,24 @@ border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
 border_color = Color(0.42352295, 0.4039154, 0.46665955, 1)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ixpfj"]
+content_margin_left = 2.0
+content_margin_top = 2.0
+bg_color = Color(0.003921569, 0.019607844, 0.09803922, 1)
+border_width_left = 1
+border_width_top = 1
+border_color = Color(0.23921569, 0, 0.33333334, 1)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kml2p"]
+bg_color = Color(0.003921569, 0.019607844, 0.09803922, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.23921569, 0, 0.33333334, 1)
 anti_aliasing = false
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2d0lf"]
@@ -152,12 +188,20 @@ Label/font_sizes/font_size = 6
 Label/fonts/font = ExtResource("1_705gf")
 Label/styles/focus = null
 Label/styles/normal = null
+MinionUpgradeCountHUDPanel/base_type = &"PanelContainer"
+MinionUpgradeCountHUDPanel/styles/panel = SubResource("StyleBoxFlat_jo7jg")
+MinionUpgradeHUDPanel/base_type = &"PanelContainer"
+MinionUpgradeHUDPanel/styles/panel = SubResource("StyleBoxFlat_ss5w1")
 PanelButton/base_type = &"Button"
 PanelButton/styles/focus = SubResource("StyleBoxFlat_705gf")
 PanelButton/styles/hover = SubResource("StyleBoxFlat_705gf")
 PanelButton/styles/hover_pressed = SubResource("StyleBoxFlat_705gf")
 PanelButton/styles/pressed = SubResource("StyleBoxFlat_nb527")
 PanelContainer/styles/panel = SubResource("StyleBoxFlat_v1yaa")
+PlayerUpgradeCountHUDPanel/base_type = &"PanelContainer"
+PlayerUpgradeCountHUDPanel/styles/panel = SubResource("StyleBoxFlat_ixpfj")
+PlayerUpgradeHUDPanel/base_type = &"PanelContainer"
+PlayerUpgradeHUDPanel/styles/panel = SubResource("StyleBoxFlat_kml2p")
 TooltipLabel/constants/shadow_offset_x = 1
 TooltipLabel/constants/shadow_offset_y = 1
 TooltipLabel/constants/shadow_outline_size = 1
