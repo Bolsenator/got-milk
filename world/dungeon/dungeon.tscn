@@ -7,7 +7,7 @@
 [ext_resource type="Resource" uid="uid://cu5o87jwibkar" path="res://data/upgrades/damage.tres" id="6_5hh37"]
 [ext_resource type="Resource" uid="uid://b8kvmjxcwtntt" path="res://data/upgrades/crit_chance.tres" id="7_ws2wm"]
 [ext_resource type="Resource" uid="uid://b61qjcrtwlk7e" path="res://data/upgrades/multi_attack.tres" id="8_4v1qo"]
-[ext_resource type="Resource" uid="uid://vc8cqxvf8agk" path="res://data/upgrades/summon_minion.tres" id="8_ws2wm"]
+[ext_resource type="Resource" uid="uid://vc8cqxvf8agk" path="res://data/upgrades/summon_basic_minion.tres" id="8_ws2wm"]
 [ext_resource type="PackedScene" uid="uid://70vahs1eh6qr" path="res://entities/item/misc_item/vase.tscn" id="9_ws2wm"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3xc0y"]

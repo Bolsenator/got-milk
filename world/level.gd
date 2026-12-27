@@ -83,7 +83,7 @@ func apply_upgrade(upgrade: UpgradeDefinition) -> void:
 				current_minion.apply_upgrade(upgrade)
 	
 	upgrade_counts[upgrade.stat] += 1
-	ui.hud_ui.update_upgrades_display(upgrade, upgrade_counts[upgrade.stat])
+	ui.hud_ui.update_upgrades_hud(upgrade, upgrade_counts[upgrade.stat])
 
 func _on_level_up(_player_level: int) -> void:
 	pause_controller.toggle_pause(pause_controller.PauseReason.LEVEL_UP)

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UpgradeDefinition" format=3 uid="uid://bohcllgdi7nvd"]
+
+[ext_resource type="Script" uid="uid://d2s5p23xp3yck" path="res://scripts/upgrades/upgrade_definition.gd" id="1_k5rlu"]
+[ext_resource type="Texture2D" uid="uid://cr0n0quna5jw2" path="res://data/upgrades/summon_heavy_minion.png" id="1_x6bdk"]
+
+[resource]
+script = ExtResource("1_k5rlu")
+upgrade_name = "Summon Heavy Minion"
+description = "Summon a heavy skeleton minion"
+target = 2
+stat = 13
+max_count = 5
+icon = ExtResource("1_x6bdk")
+metadata/_custom_type_script = "uid://d2s5p23xp3yck"

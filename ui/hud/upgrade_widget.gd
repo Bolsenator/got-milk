@@ -18,9 +18,7 @@ func set_border_color(target: UpgradeDefinition.Target) -> void:
 	if target == UpgradeDefinition.Target.PLAYER:
 		icon_border.theme_type_variation = "PlayerUpgradeHUDPanel"
 		count_border.theme_type_variation = "PlayerUpgradeCountHUDPanel"
-	elif target == UpgradeDefinition.Target.MINION:
+	else:
+		assert( target == UpgradeDefinition.Target.MINION )
 		icon_border.theme_type_variation = "MinionUpgradeHUDPanel"
 		count_border.theme_type_variation = "MinionUpgradeCountHUDPanel"
-	else:
-		assert(target == UpgradeDefinition.Target.SUMMON_MINION)
-		print("No border set")

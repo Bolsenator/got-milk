@@ -3,6 +3,18 @@
 [ext_resource type="Script" uid="uid://bp63bkhbu7jdk" path="res://ui/hud/hud.gd" id="1_276te"]
 [ext_resource type="Theme" uid="uid://bkeh78fptsoaf" path="res://ui/theme/ui_theme.tres" id="1_546lt"]
 [ext_resource type="Texture2D" uid="uid://bgoeeaw650cli" path="res://ui/hud/pause_button.png" id="3_w75iv"]
+[ext_resource type="Script" uid="uid://ddgl5bjdklp2t" path="res://ui/hud/minion_widgets_container.gd" id="4_imuuq"]
+[ext_resource type="PackedScene" uid="uid://c068ja0okegr8" path="res://ui/hud/minion_widget/minion_widget.tscn" id="4_w75iv"]
+[ext_resource type="Texture2D" uid="uid://d2dlamlfeu4rs" path="res://ui/hud/minion_widget/basic_minion_icon.png" id="5_aixkq"]
+[ext_resource type="Texture2D" uid="uid://bbqlqkcree5da" path="res://ui/hud/minion_widget/ranger_minion_icon.png" id="6_cxhb7"]
+[ext_resource type="Resource" uid="uid://vc8cqxvf8agk" path="res://data/upgrades/summon_basic_minion.tres" id="6_p3vm3"]
+[ext_resource type="Texture2D" uid="uid://ci87321kevxlx" path="res://ui/hud/minion_widget/heavy_minion_icon.png" id="7_5uuaq"]
+[ext_resource type="Resource" uid="uid://cj8rx2muudtqu" path="res://data/upgrades/summon_ranger_minion.tres" id="8_3mxrk"]
+[ext_resource type="Texture2D" uid="uid://c7unklldkcgpr" path="res://ui/hud/minion_widget/mage_minion_icon.png" id="8_p3vm3"]
+[ext_resource type="Resource" uid="uid://bohcllgdi7nvd" path="res://data/upgrades/summon_heavy_minion.tres" id="9_5mn0o"]
+[ext_resource type="Texture2D" uid="uid://jfxativ8d6vu" path="res://ui/hud/minion_widget/cleric_minion_icon.png" id="9_gv4gi"]
+[ext_resource type="Resource" uid="uid://d2j5i76xxdhbs" path="res://data/upgrades/summon_mage_minion.tres" id="12_6gxmt"]
+[ext_resource type="Resource" uid="uid://dcol6fx8uujyd" path="res://data/upgrades/summon_cleric_minion.tres" id="14_olkg6"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e0nub"]
 content_margin_left = 4.0
@@ -114,25 +126,52 @@ theme_override_constants/margin_right = 4
 process_mode = 3
 layout_mode = 2
 
-[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer/MarginContainer/HBoxContainer" unique_id=688086703]
+[node name="PauseButtonPanel" type="PanelContainer" parent="VBoxContainer/MarginContainer/HBoxContainer" unique_id=688086703]
 layout_mode = 2
+size_flags_vertical = 4
 theme_override_styles/panel = SubResource("StyleBoxFlat_gfles")
 
-[node name="PauseButton" type="Button" parent="VBoxContainer/MarginContainer/HBoxContainer/PanelContainer" unique_id=836336845]
+[node name="PauseButton" type="Button" parent="VBoxContainer/MarginContainer/HBoxContainer/PauseButtonPanel" unique_id=836336845]
 layout_mode = 2
 size_flags_vertical = 0
 theme_type_variation = &"BackButton"
 icon = ExtResource("3_w75iv")
 
-[node name="MinionCounts" type="PanelContainer" parent="VBoxContainer/MarginContainer/HBoxContainer" unique_id=2002066395]
-custom_minimum_size = Vector2(60, 0)
+[node name="MinionWidgetsPanel" type="PanelContainer" parent="VBoxContainer/MarginContainer/HBoxContainer" unique_id=2002066395]
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_o2lis")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/MarginContainer/HBoxContainer/MinionCounts" unique_id=1237928887]
+[node name="MinionWidgetsContainer" type="HBoxContainer" parent="VBoxContainer/MarginContainer/HBoxContainer/MinionWidgetsPanel" unique_id=1237928887]
+custom_minimum_size = Vector2(0, 20)
 layout_mode = 2
+script = ExtResource("4_imuuq")
 
-[node name="ColorRect" type="ColorRect" parent="VBoxContainer/MarginContainer/HBoxContainer/MinionCounts" unique_id=305326921]
+[node name="BasicMinionWidget" parent="VBoxContainer/MarginContainer/HBoxContainer/MinionWidgetsPanel/MinionWidgetsContainer" unique_id=261507067 instance=ExtResource("4_w75iv")]
+layout_mode = 2
+upgrade_definition = ExtResource("6_p3vm3")
+minion_icon = ExtResource("5_aixkq")
+
+[node name="RangerMinionWidget" parent="VBoxContainer/MarginContainer/HBoxContainer/MinionWidgetsPanel/MinionWidgetsContainer" unique_id=286302022 instance=ExtResource("4_w75iv")]
+layout_mode = 2
+upgrade_definition = ExtResource("8_3mxrk")
+minion_icon = ExtResource("6_cxhb7")
+
+[node name="HeavyMinionWidget" parent="VBoxContainer/MarginContainer/HBoxContainer/MinionWidgetsPanel/MinionWidgetsContainer" unique_id=299769521 instance=ExtResource("4_w75iv")]
+layout_mode = 2
+upgrade_definition = ExtResource("9_5mn0o")
+minion_icon = ExtResource("7_5uuaq")
+
+[node name="MageMinionWidget" parent="VBoxContainer/MarginContainer/HBoxContainer/MinionWidgetsPanel/MinionWidgetsContainer" unique_id=136995011 instance=ExtResource("4_w75iv")]
+layout_mode = 2
+upgrade_definition = ExtResource("12_6gxmt")
+minion_icon = ExtResource("8_p3vm3")
+
+[node name="ClericMinionWidget" parent="VBoxContainer/MarginContainer/HBoxContainer/MinionWidgetsPanel/MinionWidgetsContainer" unique_id=857899160 instance=ExtResource("4_w75iv")]
+layout_mode = 2
+upgrade_definition = ExtResource("14_olkg6")
+minion_icon = ExtResource("9_gv4gi")
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer/MarginContainer/HBoxContainer/MinionWidgetsPanel" unique_id=305326921]
 custom_minimum_size = Vector2(0, 1)
 layout_mode = 2
 size_flags_vertical = 0
@@ -140,5 +179,6 @@ color = Color(0.2901961, 0.67058825, 0.44705883, 1)
 
 [node name="UpgradeCounts" type="HBoxContainer" parent="VBoxContainer/MarginContainer/HBoxContainer" unique_id=714863660]
 layout_mode = 2
+size_flags_vertical = 4
 
-[connection signal="pressed" from="VBoxContainer/MarginContainer/HBoxContainer/PanelContainer/PauseButton" to="." method="_on_pause_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/MarginContainer/HBoxContainer/PauseButtonPanel/PauseButton" to="." method="_on_pause_button_pressed"]

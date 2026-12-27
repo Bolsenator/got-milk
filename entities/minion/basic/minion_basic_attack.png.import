@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://7x3ghr46v6sf"
-path="res://.godot/imported/minion_basic_idle.png-1eca8686eb906872a02611b9dfc5b3fa.ctex"
+uid="uid://bj4ytbdijrpsb"
+path="res://.godot/imported/minion_basic_attack.png-7d4764d18b374a6f891a6e7d8d2a037e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://entities/minion/minion_basic_idle.png"
-dest_files=["res://.godot/imported/minion_basic_idle.png-1eca8686eb906872a02611b9dfc5b3fa.ctex"]
+source_file="res://entities/minion/basic/minion_basic_attack.png"
+dest_files=["res://.godot/imported/minion_basic_attack.png-7d4764d18b374a6f891a6e7d8d2a037e.ctex"]
 
 [params]
 

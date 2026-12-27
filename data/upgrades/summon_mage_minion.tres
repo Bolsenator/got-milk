@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="UpgradeDefinition" format=3 uid="uid://d2j5i76xxdhbs"]
+
+[ext_resource type="Script" uid="uid://d2s5p23xp3yck" path="res://scripts/upgrades/upgrade_definition.gd" id="1_n8um6"]
+
+[resource]
+script = ExtResource("1_n8um6")
+upgrade_name = "Summon Mage Minion"
+description = "Summon a mage skeleton minion"
+target = 2
+stat = 14
+max_count = 5
+metadata/_custom_type_script = "uid://d2s5p23xp3yck"

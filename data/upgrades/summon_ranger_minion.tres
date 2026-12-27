@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="UpgradeDefinition" format=3 uid="uid://cj8rx2muudtqu"]
+
+[ext_resource type="Script" uid="uid://d2s5p23xp3yck" path="res://scripts/upgrades/upgrade_definition.gd" id="1_8r5sx"]
+
+[resource]
+script = ExtResource("1_8r5sx")
+upgrade_name = "Summon Ranger Minion"
+description = "Summon a ranger skeleton minion"
+target = 2
+stat = 12
+max_count = 5
+metadata/_custom_type_script = "uid://d2s5p23xp3yck"

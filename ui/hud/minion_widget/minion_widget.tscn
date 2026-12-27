@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://c068ja0okegr8"]
+
+[ext_resource type="Theme" uid="uid://bkeh78fptsoaf" path="res://ui/theme/ui_theme.tres" id="1_b3ced"]
+[ext_resource type="Script" uid="uid://dsyix8yaqvgxf" path="res://ui/hud/minion_widget/minion_widget.gd" id="2_qbh8e"]
+
+[node name="MinionWidget" type="VBoxContainer" unique_id=205958907]
+custom_minimum_size = Vector2(16, 16)
+anchors_preset = -1
+anchor_left = 0.017
+anchor_top = 0.030000001
+anchor_right = 0.017
+anchor_bottom = 0.030000001
+offset_left = -8.160001
+offset_top = -8.1
+offset_right = 7.839999
+offset_bottom = 7.8999996
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("1_b3ced")
+theme_override_constants/separation = 2
+script = ExtResource("2_qbh8e")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1743285116]
+layout_mode = 2
+theme_override_constants/margin_left = 2
+theme_override_constants/margin_top = 2
+
+[node name="MinionIcon" type="TextureRect" parent="MarginContainer" unique_id=381579650]
+layout_mode = 2
+stretch_mode = 2
+
+[node name="MinionCount" type="Label" parent="." unique_id=1982372787]
+layout_mode = 2
+size_flags_vertical = 10
+theme_override_colors/font_color = Color(1, 0.9411765, 0.85882354, 1)
+horizontal_alignment = 1

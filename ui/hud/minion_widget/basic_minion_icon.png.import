@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c2pxqjnnsepfg"
-path="res://.godot/imported/summon_minion.png-806519bfa0618f14160f14739b716b80.ctex"
+uid="uid://d2dlamlfeu4rs"
+path="res://.godot/imported/basic_minion_icon.png-b46057ea4374c2bc59a94b9ba48f964b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://data/upgrades/summon_minion.png"
-dest_files=["res://.godot/imported/summon_minion.png-806519bfa0618f14160f14739b716b80.ctex"]
+source_file="res://ui/hud/minion_widget/basic_minion_icon.png"
+dest_files=["res://.godot/imported/basic_minion_icon.png-b46057ea4374c2bc59a94b9ba48f964b.ctex"]
 
 [params]
 
