@@ -5,6 +5,8 @@ extends CharacterBody2D
 @onready var navigation_agent: NavigationAgent2D = $NavigationAgent2D
 @onready var on_screen_notifier: VisibleOnScreenNotifier2D = $VisibleOnScreenNotifier2D
 
+@export var offscreen_indicator_icon: Texture2D
+
 signal died(_exp_reward: int, _position: Vector2)
 signal create_offscreen_indicator(entity: Node, texture: Texture2D)
 
@@ -64,7 +66,7 @@ func set_boss() -> void:
 	max_health *= boss_multiplier_health
 	damage *= boss_multiplier_damage
 	exp_reward *= boss_multiplier_exp
-	create_offscreen_indicator.emit(self, animated_sprite.sprite_frames.get_frame_texture("idle",0))
+	create_offscreen_indicator.emit(self, offscreen_indicator_icon)
 
 func set_target_position() -> void:
 	current_target_position = player.global_position 

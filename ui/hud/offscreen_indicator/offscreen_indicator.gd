@@ -3,10 +3,10 @@ extends Node2D
 var entity: Node
 var player: CharacterBody2D
 
-var left_margin: float = 64.0
-var top_margin: float = 192.0
-var right_margin: float = 64.0
-var bottom_margin: float = 64.0
+var left_margin: float = 16.0
+var top_margin: float = 64.0
+var right_margin: float = 16.0
+var bottom_margin: float = 16.0
 
 @onready var arrow_sprite: Sprite2D = $ArrowSprite
 @onready var entity_sprite: Sprite2D = $EntitySprite

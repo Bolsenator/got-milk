@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bh5e8htrtsyur"]
 
 [ext_resource type="Script" uid="uid://cduwsai3luqmo" path="res://entities/enemy/enemy_base.gd" id="1_6gc6p"]
+[ext_resource type="Texture2D" uid="uid://bo0f48yjv5mts" path="res://ui/hud/offscreen_indicator/enemy.png" id="2_i451i"]
 [ext_resource type="Texture2D" uid="uid://opi1v33mi233" path="res://entities/enemy/placeholder_enemy_sprite.png" id="2_x2vhn"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_6gc6p"]
@@ -27,6 +28,7 @@ process_mode = 1
 collision_layer = 16
 collision_mask = 17
 script = ExtResource("1_6gc6p")
+offscreen_indicator_icon = ExtResource("2_i451i")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=833127862]
 sprite_frames = SubResource("SpriteFrames_6gc6p")
