@@ -4,10 +4,10 @@
 [ext_resource type="Script" uid="uid://bo5kt6xjjh16s" path="res://ui/level_up/upgrade_button.gd" id="2_s5mmi"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_21qrn"]
-content_margin_left = 8.0
-content_margin_top = 4.0
-content_margin_right = 8.0
-content_margin_bottom = 4.0
+content_margin_left = 1.0
+content_margin_top = 1.0
+content_margin_right = 1.0
+content_margin_bottom = 1.0
 bg_color = Color(0.16470589, 0.15294118, 0.1882353, 1)
 border_width_left = 1
 border_width_top = 1
@@ -43,9 +43,19 @@ grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+mouse_filter = 1
 theme = ExtResource("1_6xday")
 theme_override_styles/panel = SubResource("StyleBoxFlat_21qrn")
 script = ExtResource("2_s5mmi")
+minion_accent_color = Color(0.29019165, 0.670578, 0.447052, 1)
+minion_icon_border_color = Color(0.011764526, 0.34509277, 0.25489807, 1)
+player_accent_color = Color(0.7686157, 0.3097992, 0.6274414, 1)
+player_icon_border_color = Color(0.23921204, 0, 0.33332825, 1)
+
+[node name="PanelAccent" type="ColorRect" parent="." unique_id=1978886073]
+custom_maximum_size = Vector2(-1, 3)
+layout_mode = 2
+mouse_filter = 2
 
 [node name="Button" type="Button" parent="." unique_id=109909087]
 layout_mode = 2
@@ -54,50 +64,64 @@ text = "
 "
 expand_icon = true
 
-[node name="UpgradeDisplay" type="VBoxContainer" parent="." unique_id=2107229157]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=989390158]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 4
+
+[node name="UpgradeDisplay" type="VBoxContainer" parent="MarginContainer" unique_id=2107229157]
 layout_mode = 2
 size_flags_vertical = 4
+mouse_filter = 2
 theme_override_constants/separation = 8
 
-[node name="Target" type="Label" parent="UpgradeDisplay" unique_id=576698504]
+[node name="Target" type="Label" parent="MarginContainer/UpgradeDisplay" unique_id=576698504]
 layout_mode = 2
 horizontal_alignment = 1
 
-[node name="PanelContainer" type="PanelContainer" parent="UpgradeDisplay" unique_id=29336000]
+[node name="IconPanel" type="PanelContainer" parent="MarginContainer/UpgradeDisplay" unique_id=29336000]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_s5mmi")
 
-[node name="Icon" type="TextureRect" parent="UpgradeDisplay/PanelContainer" unique_id=735970369]
+[node name="Icon" type="TextureRect" parent="MarginContainer/UpgradeDisplay/IconPanel" unique_id=735970369]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+mouse_filter = 2
 stretch_mode = 2
 
-[node name="Name" type="Label" parent="UpgradeDisplay" unique_id=815551361]
+[node name="Name" type="Label" parent="MarginContainer/UpgradeDisplay" unique_id=815551361]
 layout_mode = 2
 theme_type_variation = &"HeaderLabel"
 horizontal_alignment = 1
 
-[node name="Separator" type="ColorRect" parent="UpgradeDisplay" unique_id=128503991]
+[node name="Separator" type="ColorRect" parent="MarginContainer/UpgradeDisplay" unique_id=128503991]
 custom_minimum_size = Vector2(0, 1)
 custom_maximum_size = Vector2(-1, 1)
 layout_mode = 2
 size_flags_vertical = 3
+mouse_filter = 2
 color = Color(0.42352942, 0.40392157, 0.46666667, 1)
 
-[node name="IncrementAmount" type="Label" parent="UpgradeDisplay" unique_id=864722028]
+[node name="IncrementAmount" type="Label" parent="MarginContainer/UpgradeDisplay" unique_id=864722028]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.2901961, 0.67058825, 0.44705883, 1)
 horizontal_alignment = 1
 
-[node name="Description" type="Label" parent="UpgradeDisplay" unique_id=988568260]
+[node name="Description" type="Label" parent="MarginContainer/UpgradeDisplay" unique_id=988568260]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="Rank" type="Label" parent="UpgradeDisplay" unique_id=176302062]
+[node name="Rank" type="Label" parent="MarginContainer/UpgradeDisplay" unique_id=176302062]
 layout_mode = 2
 horizontal_alignment = 1
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

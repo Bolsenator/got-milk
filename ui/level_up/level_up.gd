@@ -13,7 +13,7 @@ func populate_upgrade_buttons(upgrades: Array) -> void:
 		# Set button info based on chosen upgrade
 		upgrade_button.initialize(upgrade)
 		
-		# 
+		upgrade_button.upgrade_button_pressed.connect(_on_upgrade_selected)
 		
 		
 		#if upgrade_button.pressed.is_connected(_on_upgrade_selected):
