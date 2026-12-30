@@ -2,20 +2,14 @@
 
 [ext_resource type="Script" uid="uid://c674xd42urld3" path="res://ui/level_up/level_up.gd" id="1_anw3t"]
 [ext_resource type="Theme" uid="uid://bkeh78fptsoaf" path="res://ui/theme/ui_theme.tres" id="1_w8hue"]
-[ext_resource type="Texture2D" uid="uid://bko6du74afear" path="res://ui/theme/basic_menu.png" id="3_wlfol"]
+[ext_resource type="PackedScene" uid="uid://db7lu2guip8vv" path="res://ui/level_up/upgrade_button.tscn" id="3_5vd5j"]
 
 [node name="LevelUp" type="Control" unique_id=88389703]
 process_mode = 3
 layout_mode = 3
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -240.0
-offset_top = -135.0
-offset_right = 240.0
-offset_bottom = 135.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 0
@@ -23,27 +17,7 @@ mouse_filter = 2
 theme = ExtResource("1_w8hue")
 script = ExtResource("1_anw3t")
 
-[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=824338216]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -208.0
-offset_top = -103.0
-offset_right = 208.0
-offset_bottom = 105.0
-grow_horizontal = 2
-grow_vertical = 2
-texture = ExtResource("3_wlfol")
-region_rect = Rect2(7, 7, 34, 34)
-patch_margin_left = 21
-patch_margin_top = 20
-patch_margin_right = 21
-patch_margin_bottom = 20
-
-[node name="MarginContainer" type="MarginContainer" parent="NinePatchRect" unique_id=748570909]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=748570909]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -51,50 +25,38 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_constants/margin_left = 20
-theme_override_constants/margin_top = 20
-theme_override_constants/margin_right = 20
-theme_override_constants/margin_bottom = 20
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 42
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
 
-[node name="UpgradeButtons" type="VBoxContainer" parent="NinePatchRect/MarginContainer" unique_id=987486858]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1955499142]
 layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1687624798]
+layout_mode = 2
+theme_type_variation = &"HeaderLabel"
+text = "LEVEL UP !"
+horizontal_alignment = 1
+
+[node name="UpgradeButtons" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1839392528]
+layout_mode = 2
+size_flags_vertical = 3
 mouse_filter = 2
+theme_override_constants/separation = 16
 alignment = 1
 
-[node name="Upgrade1" type="Button" parent="NinePatchRect/MarginContainer/UpgradeButtons" unique_id=1741274740]
-custom_minimum_size = Vector2(320, 32)
+[node name="Upgrade1" parent="MarginContainer/VBoxContainer/UpgradeButtons" unique_id=2062565401 instance=ExtResource("3_5vd5j")]
 layout_mode = 2
-size_flags_vertical = 3
-text = "Upgrade 1"
-expand_icon = true
 
-[node name="Upgrade2" type="Button" parent="NinePatchRect/MarginContainer/UpgradeButtons" unique_id=2063159970]
-custom_minimum_size = Vector2(192, 32)
+[node name="Upgrade2" parent="MarginContainer/VBoxContainer/UpgradeButtons" unique_id=1216052794 instance=ExtResource("3_5vd5j")]
 layout_mode = 2
-size_flags_vertical = 3
-text = "Upgrade 2"
-expand_icon = true
 
-[node name="Upgrade3" type="Button" parent="NinePatchRect/MarginContainer/UpgradeButtons" unique_id=499754570]
-custom_minimum_size = Vector2(192, 32)
+[node name="Upgrade3" parent="MarginContainer/VBoxContainer/UpgradeButtons" unique_id=813997313 instance=ExtResource("3_5vd5j")]
 layout_mode = 2
-size_flags_vertical = 3
-text = "Upgrade 3"
-expand_icon = true
 
-[node name="Upgrade4" type="Button" parent="NinePatchRect/MarginContainer/UpgradeButtons" unique_id=175250722]
-custom_minimum_size = Vector2(192, 32)
+[node name="Upgrade4" parent="MarginContainer/VBoxContainer/UpgradeButtons" unique_id=901622526 instance=ExtResource("3_5vd5j")]
 layout_mode = 2
-size_flags_vertical = 3
-text = "Upgrade 4
-"
-expand_icon = true
 
-[node name="Upgrade5" type="Button" parent="NinePatchRect/MarginContainer/UpgradeButtons" unique_id=1543966007]
-custom_minimum_size = Vector2(192, 32)
+[node name="Upgrade5" parent="MarginContainer/VBoxContainer/UpgradeButtons" unique_id=875267288 instance=ExtResource("3_5vd5j")]
 layout_mode = 2
-size_flags_vertical = 3
-text = "Upgrade 5"
-expand_icon = true
