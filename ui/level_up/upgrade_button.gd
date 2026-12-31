@@ -1,21 +1,22 @@
 extends Button
 
-@onready var button: Button = $Button
-@onready var panel_accent: ColorRect = $PanelAccent
-@onready var target: Label = $MarginContainer/UpgradeDisplay/Target
-@onready var upgrade_icon: TextureRect = $MarginContainer/UpgradeDisplay/IconPanel/Icon
-@onready var icon_border: PanelContainer = $MarginContainer/UpgradeDisplay/IconPanel
-@onready var upgrade_name: Label = $MarginContainer/UpgradeDisplay/Name
-@onready var increment_amount: Label = $MarginContainer/UpgradeDisplay/IncrementAmount
-@onready var description: Label = $MarginContainer/UpgradeDisplay/Description
-@onready var rank: Label = $MarginContainer/UpgradeDisplay/Rank
-@onready var rank_ticks: GridContainer = $MarginContainer/UpgradeDisplay/RankTicks
-@onready var new_indicator: MarginContainer = $NewIndicator
+@onready var button_contents: Control = $ButtonContents
+@onready var panel_accent: ColorRect = $ButtonContents/PanelAccent
+@onready var target: Label = $ButtonContents/MarginContainer/UpgradeDisplay/Target
+@onready var upgrade_icon: TextureRect = $ButtonContents/MarginContainer/UpgradeDisplay/IconPanel/Icon
+@onready var icon_border: PanelContainer = $ButtonContents/MarginContainer/UpgradeDisplay/IconPanel
+@onready var upgrade_name: Label = $ButtonContents/MarginContainer/UpgradeDisplay/Name
+@onready var increment_amount: Label = $ButtonContents/MarginContainer/UpgradeDisplay/IncrementAmount
+@onready var description: Label = $ButtonContents/MarginContainer/UpgradeDisplay/Description
+@onready var rank: Label = $ButtonContents/MarginContainer/UpgradeDisplay/Rank
+@onready var rank_ticks: GridContainer = $ButtonContents/MarginContainer/UpgradeDisplay/RankTicks
+@onready var new_indicator: MarginContainer = $ButtonContents/NewIndicator
 
 signal upgrade_button_pressed(upgrade: UpgradeDefinition)
 
 var upgrade: UpgradeDefinition
 
+@export var button_hover_y_offset: float
 @export var player_accent_color: Color
 @export var minion_accent_color: Color
 @export var rank_ticks_scene: PackedScene
@@ -66,3 +67,11 @@ func initialize(_upgrade: UpgradeDefinition, upgrade_count: int) -> void:
 
 func _on_button_pressed() -> void:
 	upgrade_button_pressed.emit(upgrade)
+
+func _on_mouse_entered() -> void:
+	position.y -= button_hover_y_offset
+	button_contents.position.y -= button_hover_y_offset -3 # 3 offsets hovered border thickness which is different from normal border thickness
+
+func _on_mouse_exited() -> void:
+	position.y += button_hover_y_offset
+	button_contents.position.y += button_hover_y_offset -3 # 3 offsets hovered border thickness which is different from normal border thickness
