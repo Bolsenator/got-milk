@@ -9,6 +9,7 @@ extends PanelContainer
 @onready var increment_amount: Label = $MarginContainer/UpgradeDisplay/IncrementAmount
 @onready var description: Label = $MarginContainer/UpgradeDisplay/Description
 @onready var rank: Label = $MarginContainer/UpgradeDisplay/Rank
+@onready var rank_ticks: HBoxContainer = $MarginContainer/UpgradeDisplay/RankTicks
 
 signal upgrade_button_pressed(upgrade: UpgradeDefinition)
 
@@ -16,10 +17,12 @@ var upgrade: UpgradeDefinition
 
 @export var player_accent_color: Color
 @export var minion_accent_color: Color
+@export var rank_ticks_scene: PackedScene
 
-func initialize(_upgrade: UpgradeDefinition) -> void:
+func initialize(_upgrade: UpgradeDefinition, upgrade_count: int) -> void:
 	upgrade = _upgrade
 	
+	# Set variable colors and names
 	if upgrade.target == UpgradeDefinition.Target.PLAYER:
 		target.text = "NECROMANCER"
 		target.add_theme_color_override("font_color", player_accent_color)
@@ -31,11 +34,29 @@ func initialize(_upgrade: UpgradeDefinition) -> void:
 		panel_accent.color = minion_accent_color
 		icon_border.theme_type_variation = "MinionUpgradeIconBorder"
 	
-	target.text = UpgradeDefinition.Target.find_key(upgrade.target)
+	# Set names from upgrade
 	icon.texture = upgrade.icon
 	upgrade_name.text = upgrade.upgrade_name.to_upper()
 	increment_amount.text = upgrade.short_desciption.to_upper()
 	description.text = upgrade.description.to_upper()
+	rank.text = "RANK " + str(upgrade_count) + " > " + str(upgrade_count + 1)
+	
+	# Clear rank ticks
+	for child: Control in rank_ticks.get_children():
+		child.queue_free()
+	
+	# Set rank ticks
+	for upgrade_level: int in range(upgrade.max_count):
+		var new_rank_ticks_scene: Node = rank_ticks_scene.instantiate()
+		rank_ticks.add_child(new_rank_ticks_scene)
+		
+		if upgrade_level < upgrade_count:
+			new_rank_ticks_scene.set_state(new_rank_ticks_scene.State.OBTAINED)
+		elif upgrade_level == upgrade_count:
+			new_rank_ticks_scene.set_state(new_rank_ticks_scene.State.SELECTED)
+		else:
+			assert(upgrade_level > upgrade_count)
+			new_rank_ticks_scene.set_state(new_rank_ticks_scene.State.EMPTY)
 
 func _on_button_pressed() -> void:
 	upgrade_button_pressed.emit(upgrade)

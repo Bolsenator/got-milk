@@ -94,7 +94,7 @@ func _on_level_up(_player_level: int) -> void:
 			current_upgrade_options.append(upgrade)
 		if current_upgrade_options.size() >= number_of_upgrade_choices:
 			break
-	ui.level_up_ui.populate_upgrade_buttons(current_upgrade_options)
+	ui.level_up_ui.populate_upgrade_buttons(current_upgrade_options, upgrade_counts)
 	ui.show_level_up_ui()
 
 func _on_apply_upgrade(upgrade: UpgradeDefinition) -> void:

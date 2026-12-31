@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b8wuc54vxtreh"]
 
-[ext_resource type="Script" uid="uid://bahgx3v5lapo2" path="res://ui/level_up/upgrade_rank_tick.gd" id="1_efy2o"]
-[ext_resource type="Theme" uid="uid://bkeh78fptsoaf" path="res://ui/theme/ui_theme.tres" id="1_n8dh8"]
+[ext_resource type="Script" uid="uid://bahgx3v5lapo2" path="res://ui/level_up/upgrade_rank_tick.gd" id="1_2vxgw"]
+[ext_resource type="Theme" uid="uid://bkeh78fptsoaf" path="res://ui/theme/ui_theme.tres" id="2_a7jh4"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_efy2o"]
 draw_center = false
@@ -29,7 +29,7 @@ layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
-script = ExtResource("1_efy2o")
+script = ExtResource("1_2vxgw")
 
 [node name="UpgradeEmpty" type="Panel" parent="." unique_id=1010627463]
 visible = false
@@ -41,7 +41,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("1_n8dh8")
+theme = ExtResource("2_a7jh4")
 theme_override_styles/panel = SubResource("StyleBoxFlat_efy2o")
 
 [node name="UpgradeObtained" type="Panel" parent="." unique_id=877711410]
