@@ -1,9 +1,9 @@
-extends PanelContainer
+extends Button
 
 @onready var button: Button = $Button
 @onready var panel_accent: ColorRect = $PanelAccent
 @onready var target: Label = $MarginContainer/UpgradeDisplay/Target
-@onready var icon: TextureRect = $MarginContainer/UpgradeDisplay/IconPanel/Icon
+@onready var upgrade_icon: TextureRect = $MarginContainer/UpgradeDisplay/IconPanel/Icon
 @onready var icon_border: PanelContainer = $MarginContainer/UpgradeDisplay/IconPanel
 @onready var upgrade_name: Label = $MarginContainer/UpgradeDisplay/Name
 @onready var increment_amount: Label = $MarginContainer/UpgradeDisplay/IncrementAmount
@@ -41,7 +41,7 @@ func initialize(_upgrade: UpgradeDefinition, upgrade_count: int) -> void:
 		new_indicator.visible = false
 	
 	# Set names from upgrade
-	icon.texture = upgrade.icon
+	upgrade_icon.texture = upgrade.icon
 	upgrade_name.text = upgrade.upgrade_name.to_upper()
 	increment_amount.text = upgrade.short_desciption.to_upper()
 	description.text = upgrade.description.to_upper()

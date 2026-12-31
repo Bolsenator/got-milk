@@ -57,6 +57,3 @@ layout_mode = 2
 
 [node name="Upgrade4" parent="MarginContainer/VBoxContainer/UpgradeButtons" unique_id=901622526 instance=ExtResource("3_5vd5j")]
 layout_mode = 2
-
-[node name="Upgrade5" parent="MarginContainer/VBoxContainer/UpgradeButtons" unique_id=875267288 instance=ExtResource("3_5vd5j")]
-layout_mode = 2

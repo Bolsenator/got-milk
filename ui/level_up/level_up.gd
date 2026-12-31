@@ -6,7 +6,7 @@ signal apply_upgrade(upgrade: UpgradeDefinition)
 
 func populate_upgrade_buttons(upgrades: Array, upgrade_counts: Dictionary) -> void:
 	# Receives list of randomized order upgrades, loop through the first 4, adding them to buttons
-	for upgrade_button: PanelContainer in upgrade_buttons.get_children():
+	for upgrade_button: Button in upgrade_buttons.get_children():
 		# Choose upgrade in list
 		var upgrade: UpgradeDefinition = upgrades.pop_back()
 		
