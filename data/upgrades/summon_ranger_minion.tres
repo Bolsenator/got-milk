@@ -5,7 +5,8 @@
 [resource]
 script = ExtResource("1_8r5sx")
 upgrade_name = "Summon Ranger Minion"
-description = "Summon a ranger skeleton minion"
+description = "Summon a ranger skeleton minion that shoots enemies from a distance."
+short_desciption = "+1 Ranger Minion"
 target = 2
 stat = 12
 max_count = 5

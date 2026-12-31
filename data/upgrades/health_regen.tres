@@ -6,7 +6,8 @@
 [resource]
 script = ExtResource("1_6mj8d")
 upgrade_name = "Health Regen"
-description = "Increase % of health regenerated per second by 1%"
+description = "Increase passive health regeneration."
+short_desciption = "+1% HP Gain / s"
 stat = 2
 bonus = 0.01
 max_count = 5

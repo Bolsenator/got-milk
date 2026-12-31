@@ -6,7 +6,8 @@
 [resource]
 script = ExtResource("1_bnjqk")
 upgrade_name = "Minion Damage"
-description = "Increase minion damage by 50%"
+description = "Minion attacks deal more damage to enemies."
+short_desciption = "+50% Dmg"
 target = 1
 stat = 8
 bonus = 0.5

@@ -5,7 +5,8 @@
 [resource]
 script = ExtResource("1_qssci")
 upgrade_name = "Summon Cleric Minion"
-description = "Summon a cleric skeleton minion"
+description = "Summon a cleric skeleton minion that buffs allies and debuffs enemies."
+short_desciption = "+1 Cleric Minion"
 target = 2
 stat = 15
 max_count = 5

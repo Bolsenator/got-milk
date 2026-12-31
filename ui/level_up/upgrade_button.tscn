@@ -23,9 +23,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -28.0
-offset_top = -28.0
+offset_top = -49.0
 offset_right = 28.0
-offset_bottom = 28.0
+offset_bottom = 52.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 3
@@ -53,13 +53,12 @@ expand_icon = true
 layout_mode = 2
 mouse_filter = 2
 theme_override_constants/margin_left = 4
-theme_override_constants/margin_top = 4
+theme_override_constants/margin_top = 8
 theme_override_constants/margin_right = 4
 theme_override_constants/margin_bottom = 4
 
 [node name="UpgradeDisplay" type="VBoxContainer" parent="MarginContainer" unique_id=2107229157]
 layout_mode = 2
-size_flags_vertical = 4
 mouse_filter = 2
 theme_override_constants/separation = 8
 
@@ -81,9 +80,15 @@ mouse_filter = 2
 stretch_mode = 2
 
 [node name="Name" type="Label" parent="MarginContainer/UpgradeDisplay" unique_id=815551361]
+custom_minimum_size = Vector2(0, 18)
+custom_maximum_size = Vector2(-1, 18)
 layout_mode = 2
+size_flags_vertical = 3
 theme_type_variation = &"HeaderLabel"
 horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+max_lines_visible = 2
 
 [node name="Separator" type="ColorRect" parent="MarginContainer/UpgradeDisplay" unique_id=128503991]
 custom_minimum_size = Vector2(0, 1)
@@ -107,6 +112,12 @@ autowrap_mode = 2
 
 [node name="Rank" type="Label" parent="MarginContainer/UpgradeDisplay" unique_id=176302062]
 layout_mode = 2
+size_flags_vertical = 8
+text = "RANK X > Y"
 horizontal_alignment = 1
+
+[node name="RankTicks" type="HBoxContainer" parent="MarginContainer/UpgradeDisplay" unique_id=1598504929]
+layout_mode = 2
+size_flags_vertical = 4
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

@@ -6,7 +6,8 @@
 [resource]
 script = ExtResource("1_k5rlu")
 upgrade_name = "Summon Heavy Minion"
-description = "Summon a heavy skeleton minion"
+description = "Summon a heavy skeleton minion that makes slow powerful attacks."
+short_desciption = "+1 Heavy Minion"
 target = 2
 stat = 13
 max_count = 5

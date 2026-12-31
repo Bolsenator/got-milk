@@ -6,7 +6,8 @@
 [resource]
 script = ExtResource("1_tjyu4")
 upgrade_name = "Damage Reduction"
-description = "Decrease damage taken by 5%"
+description = "Take less damage each time you are hit."
+short_desciption = "-5% Dmg Taken"
 bonus = 0.05
 max_count = 5
 icon = ExtResource("1_oycfr")

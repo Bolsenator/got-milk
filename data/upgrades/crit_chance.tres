@@ -6,7 +6,8 @@
 [resource]
 script = ExtResource("1_llsih")
 upgrade_name = "Minion Crit Chance"
-description = "Increase the chance that minions attacks crit by 5%"
+description = "Minions land critical hits more often."
+short_desciption = "+5% Crit Chance"
 target = 1
 stat = 6
 bonus = 0.05

@@ -5,7 +5,8 @@
 [resource]
 script = ExtResource("1_n8um6")
 upgrade_name = "Summon Mage Minion"
-description = "Summon a mage skeleton minion"
+description = "Summon a mage skeleton minion that launches large fireballs at the enemies."
+short_desciption = "+1 Mage Minion"
 target = 2
 stat = 14
 max_count = 5

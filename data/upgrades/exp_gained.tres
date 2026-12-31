@@ -6,7 +6,8 @@
 [resource]
 script = ExtResource("1_rc1ug")
 upgrade_name = "Exp Gained"
-description = "Increase exp gained by 10%"
+description = "Gain more exp per milk drop collected."
+short_desciption = "+5% Exp"
 stat = 1
 bonus = 0.1
 max_count = 5

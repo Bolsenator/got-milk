@@ -6,7 +6,8 @@
 [resource]
 script = ExtResource("1_hjuyu")
 upgrade_name = "Minion Movement Speed"
-description = "Increase minion movement speed by 5%"
+description = "Minions can move more quickly."
+short_desciption = "+5% Minion Speed"
 target = 1
 stat = 9
 bonus = 0.05

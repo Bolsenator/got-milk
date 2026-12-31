@@ -6,7 +6,8 @@
 [resource]
 script = ExtResource("1_4fh3a")
 upgrade_name = "Player Movement Speed"
-description = "Increase player movement speed by 5%"
+description = "You can move more quickly."
+short_desciption = "+5% Player Speed"
 stat = 4
 bonus = 0.05
 max_count = 10

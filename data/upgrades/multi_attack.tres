@@ -6,7 +6,8 @@
 [resource]
 script = ExtResource("1_x028y")
 upgrade_name = "Multi-Attack"
-description = "Increase minion hits per attack by 1"
+description = "Minions can strike one extra time per attack."
+short_desciption = "+1 Hit"
 target = 1
 stat = 10
 bonus = 1.0

@@ -6,7 +6,8 @@
 [resource]
 script = ExtResource("1_al302")
 upgrade_name = "Minion Attack Cooldown"
-description = "Decrease minion attack cooldown by 10%"
+description = "Minions wait for a shorter time between attacks."
+short_desciption = "-10% Atk Cooldown"
 target = 1
 stat = 5
 bonus = -0.1
