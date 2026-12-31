@@ -15,9 +15,9 @@ signal upgrade_button_pressed(upgrade: UpgradeDefinition)
 var upgrade: UpgradeDefinition
 
 @export var player_accent_color: Color
-@export var player_icon_border_color: Color
+#@export var player_icon_border: 
 @export var minion_accent_color: Color
-@export var minion_icon_border_color: Color
+#@export var minion_icon_border_color: Color
 
 
 func initialize(_upgrade: UpgradeDefinition) -> void:
@@ -30,10 +30,10 @@ func initialize(_upgrade: UpgradeDefinition) -> void:
 	#rank.text = upgrade.
 	if upgrade.target == UpgradeDefinition.Target.PLAYER:
 		panel_accent.color = player_accent_color
-		#icon_border.color = player_icon_border_color
+		icon_border.theme_type_variation = "PlayerUpgradeIconBorder"
 	else: # Either minion or summon minion
 		panel_accent.color = minion_accent_color
-		#icon_border.add_theme_stylebox_override(() = minion_icon_border_color
+		icon_border.theme_type_variation = "MinionUpgradeIconBorder"
 
 func _on_button_pressed() -> void:
 	upgrade_button_pressed.emit(upgrade)
