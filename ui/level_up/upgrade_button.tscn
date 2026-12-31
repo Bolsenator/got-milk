@@ -118,10 +118,10 @@ size_flags_vertical = 8
 text = "RANK X > Y"
 horizontal_alignment = 1
 
-[node name="RankTicks" type="HBoxContainer" parent="MarginContainer/UpgradeDisplay" unique_id=1598504929]
+[node name="RankTicks" type="GridContainer" parent="MarginContainer/UpgradeDisplay" unique_id=1304137054]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_constants/separation = 1
+columns = 10
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

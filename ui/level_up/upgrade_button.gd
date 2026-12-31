@@ -9,7 +9,7 @@ extends PanelContainer
 @onready var increment_amount: Label = $MarginContainer/UpgradeDisplay/IncrementAmount
 @onready var description: Label = $MarginContainer/UpgradeDisplay/Description
 @onready var rank: Label = $MarginContainer/UpgradeDisplay/Rank
-@onready var rank_ticks: HBoxContainer = $MarginContainer/UpgradeDisplay/RankTicks
+@onready var rank_ticks: GridContainer = $MarginContainer/UpgradeDisplay/RankTicks
 
 signal upgrade_button_pressed(upgrade: UpgradeDefinition)
 
