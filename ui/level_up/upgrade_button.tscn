@@ -17,6 +17,14 @@ border_width_bottom = 1
 border_color = Color(0.42352942, 0.40392157, 0.46666667, 1)
 anti_aliasing = false
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iqbbr"]
+content_margin_left = 1.0
+content_margin_top = 1.0
+content_margin_right = 1.0
+content_margin_bottom = 1.0
+bg_color = Color(0.2901961, 0.67058825, 0.44705883, 1)
+anti_aliasing = false
+
 [node name="UpgradeButton" type="PanelContainer" unique_id=2062565401]
 anchors_preset = 8
 anchor_left = 0.5
@@ -43,6 +51,23 @@ rank_ticks_scene = ExtResource("3_iqbbr")
 custom_maximum_size = Vector2(-1, 3)
 layout_mode = 2
 mouse_filter = 2
+
+[node name="NewIndicator" type="MarginContainer" parent="." unique_id=1760847398]
+layout_mode = 2
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 3
+
+[node name="NewIndicatorPanel" type="PanelContainer" parent="NewIndicator" unique_id=435889262]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_iqbbr")
+
+[node name="NewIndicatorText" type="Label" parent="NewIndicator/NewIndicatorPanel" unique_id=1666401471]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.003921569, 0.019607844, 0.09803922, 1)
+text = "NEW"
+horizontal_alignment = 1
 
 [node name="Button" type="Button" parent="." unique_id=109909087]
 layout_mode = 2

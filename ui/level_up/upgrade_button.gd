@@ -10,6 +10,7 @@ extends PanelContainer
 @onready var description: Label = $MarginContainer/UpgradeDisplay/Description
 @onready var rank: Label = $MarginContainer/UpgradeDisplay/Rank
 @onready var rank_ticks: GridContainer = $MarginContainer/UpgradeDisplay/RankTicks
+@onready var new_indicator: MarginContainer = $NewIndicator
 
 signal upgrade_button_pressed(upgrade: UpgradeDefinition)
 
@@ -33,6 +34,11 @@ func initialize(_upgrade: UpgradeDefinition, upgrade_count: int) -> void:
 		target.add_theme_color_override("font_color", minion_accent_color)
 		panel_accent.color = minion_accent_color
 		icon_border.theme_type_variation = "MinionUpgradeIconBorder"
+	
+	if upgrade_count == 0:
+		new_indicator.visible = true
+	else:
+		new_indicator.visible = false
 	
 	# Set names from upgrade
 	icon.texture = upgrade.icon
