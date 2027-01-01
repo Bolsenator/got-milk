@@ -11,8 +11,7 @@ func update_display(upgrade: UpgradeDefinition, count: int) -> void:
 
 	# Update tooltip if applicable for the stat
 	if upgrade.target != UpgradeDefinition.Target.SUMMON_MINION:
-		var bonus_percent: float = upgrade.bonus * count * 100.0
-		tooltip_text = "%s: %+.f%%" % [upgrade.upgrade_name, bonus_percent]
+		tooltip_text =  upgrade.short_desciption.to_upper() + " PER RANK"
 
 func set_border_color(target: UpgradeDefinition.Target) -> void:
 	if target == UpgradeDefinition.Target.PLAYER:

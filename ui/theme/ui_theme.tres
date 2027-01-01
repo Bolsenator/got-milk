@@ -138,6 +138,12 @@ border_width_bottom = 1
 border_color = Color(0.23921569, 0, 0.33333334, 1)
 anti_aliasing = false
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_garf7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_i2oid"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qdpcs"]
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2d0lf"]
 content_margin_top = 4.0
 content_margin_bottom = 4.0
@@ -232,10 +238,16 @@ PlayerUpgradeHUDPanel/base_type = &"PanelContainer"
 PlayerUpgradeHUDPanel/styles/panel = SubResource("StyleBoxFlat_kml2p")
 PlayerUpgradeIconBorder/base_type = &"PanelContainer"
 PlayerUpgradeIconBorder/styles/panel = SubResource("StyleBoxFlat_pn55c")
+TooltipLabel/colors/font_color = Color(1, 0.9411765, 0.85882354, 1)
+TooltipLabel/colors/font_shadow_color = Color(0.34901962, 0.03137255, 0.07058824, 1)
 TooltipLabel/constants/shadow_offset_x = 1
 TooltipLabel/constants/shadow_offset_y = 1
 TooltipLabel/constants/shadow_outline_size = 1
-TooltipLabel/font_sizes/font_size = 20
+TooltipLabel/font_sizes/font_size = 6
+TooltipLabel/fonts/font = ExtResource("1_705gf")
+TooltipLabel/styles/focus = SubResource("StyleBoxEmpty_garf7")
+TooltipLabel/styles/normal = SubResource("StyleBoxEmpty_i2oid")
+TooltipPanel/styles/panel = SubResource("StyleBoxEmpty_qdpcs")
 VScrollBar/styles/grabber = SubResource("StyleBoxFlat_2d0lf")
 VScrollBar/styles/grabber_highlight = SubResource("StyleBoxFlat_twsdw")
 VScrollBar/styles/grabber_pressed = SubResource("StyleBoxFlat_hfqo3")
