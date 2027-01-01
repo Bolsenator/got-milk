@@ -13,6 +13,5 @@ func _on_play_pressed() -> void:
 func _on_quit_pressed() -> void:
 	quit_pressed.emit()
 
-
 func _on_credits_pressed() -> void:
 	credits_pressed.emit()

@@ -17,12 +17,15 @@ func toggle_pause(_new_pause_reason: PauseReason) -> void:
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("esc"):
-		# If not paused, attempt to pause
-		if current_pause_reason == PauseReason.NONE:
-			toggle_pause(PauseReason.MANUAL)
-		# If manually paused, attempt to resume
-		elif current_pause_reason == PauseReason.MANUAL:
-			toggle_pause(PauseReason.NONE)
-		# If paused for any other reason, silently ignore input
-		
-		get_viewport().set_input_as_handled()
+		attempt_manual_pause()
+
+func attempt_manual_pause() -> void:
+	# If not paused, attempt to pause
+	if current_pause_reason == PauseReason.NONE:
+		toggle_pause(PauseReason.MANUAL)
+	# If manually paused, attempt to resume
+	elif current_pause_reason == PauseReason.MANUAL:
+		toggle_pause(PauseReason.NONE)
+	# If paused for any other reason, silently ignore input
+	
+	get_viewport().set_input_as_handled()

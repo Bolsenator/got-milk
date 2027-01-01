@@ -25,18 +25,22 @@ var number_of_upgrade_choices: int = 5
 
 var upgrade_counts: Dictionary = {} # stat name -> int
 
+signal quit_to_menu
+
 func _ready() -> void:
 	
 	# Connect signals
 	
-	GameManager.register_level_signals(ui.pause_ui)
-	GameManager.register_level_signals(ui.level_complete_ui)
-	GameManager.register_level_signals(ui.game_over_ui)
+	GameManager.register_level_signals_old(ui.pause_ui)
+	GameManager.register_level_signals_old(ui.level_complete_ui)
+	GameManager.register_level_signals_old(ui.game_over_ui)
+	GameManager.register_level_signals(self)
 	
 	player.level_up.connect(_on_level_up)
 	player.player_died.connect(_on_game_over)
 	ui.level_up_ui.apply_upgrade.connect(_on_apply_upgrade)
 	ui.pause_ui.close_pause_menu.connect(_on_close_pause_menu)
+	ui.pause_ui.quit_to_menu_pressed.connect(_on_quit_to_menu_pressed)
 	ui.hud_ui.pause_button_pressed.connect(_on_pause_button_pressed)
 	pause_controller.game_paused.connect(_on_game_paused)
 	pause_controller.game_resumed.connect(_on_game_resumed)
@@ -125,7 +129,7 @@ func _on_minion_crit_landed(enemy_position: Vector2) -> void:
 	add_child(crit_indicator)
 
 func _on_pause_button_pressed() -> void:
-	pause_controller.toggle_pause(pause_controller.PauseReason.MANUAL)
+	pause_controller.attempt_manual_pause()
 
 func _on_game_paused() -> void:
 	ui.show_pause_ui()
@@ -135,6 +139,10 @@ func _on_game_resumed() -> void:
 
 func _on_close_pause_menu() -> void:
 	pause_controller.toggle_pause(pause_controller.PauseReason.NONE)
+
+func _on_quit_to_menu_pressed() -> void:
+	pause_controller.toggle_pause(pause_controller.PauseReason.NONE)
+	quit_to_menu.emit()
 
 func _on_game_over() -> void:
 	pause_controller.toggle_pause(pause_controller.PauseReason.GAME_OVER)

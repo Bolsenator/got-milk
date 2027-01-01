@@ -2,137 +2,173 @@
 
 [ext_resource type="Script" uid="uid://d17udyp7iu3rt" path="res://ui/pause/pause.gd" id="1_foqgb"]
 [ext_resource type="Theme" uid="uid://bkeh78fptsoaf" path="res://ui/theme/ui_theme.tres" id="1_iri2v"]
-[ext_resource type="Texture2D" uid="uid://bko6du74afear" path="res://ui/theme/basic_menu.png" id="3_moj0k"]
-[ext_resource type="Texture2D" uid="uid://bv1x60htg1bek" path="res://ui/buttons/exit_button.png" id="4_fuq3x"]
-[ext_resource type="Texture2D" uid="uid://beh7tm8f4r47c" path="res://ui/buttons/quit_button.png" id="4_ve8qa"]
-[ext_resource type="Texture2D" uid="uid://beu383x1nl0gp" path="res://ui/buttons/restart_button.png" id="5_7i4wi"]
+[ext_resource type="Texture2D" uid="uid://c2uwuhj65pphf" path="res://ui/buttons/selection_diamond.png" id="3_moj0k"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_t3fb8"]
-atlas = ExtResource("4_fuq3x")
-region = Rect2(0, 0, 16, 16)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ve8qa"]
+content_margin_left = 16.0
+content_margin_top = 16.0
+content_margin_right = 16.0
+content_margin_bottom = 16.0
+bg_color = Color(0.003921569, 0.019607844, 0.09803922, 0.7529412)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.42352295, 0.4039154, 0.46665955, 1)
+anti_aliasing = false
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_25a3s"]
-atlas = ExtResource("4_fuq3x")
-region = Rect2(16, 0, 16, 16)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fuq3x"]
+bg_color = Color(0.003921569, 0.019607844, 0.09803922, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.42352295, 0.4039154, 0.46665955, 1)
+anti_aliasing = false
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_f4hjj"]
-atlas = ExtResource("4_fuq3x")
-region = Rect2(32, 0, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ixyhc"]
-atlas = ExtResource("5_7i4wi")
-region = Rect2(0, 0, 89, 33)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_cn5ha"]
-atlas = ExtResource("5_7i4wi")
-region = Rect2(89, 0, 89, 33)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_kpvrf"]
-atlas = ExtResource("5_7i4wi")
-region = Rect2(178, 0, 89, 33)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_fuq3x"]
-atlas = ExtResource("4_ve8qa")
-region = Rect2(0, 0, 59, 33)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_7i4wi"]
-atlas = ExtResource("4_ve8qa")
-region = Rect2(59, 0, 59, 33)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_r40wx"]
-atlas = ExtResource("4_ve8qa")
-region = Rect2(118, 0, 59, 33)
-
-[node name="Pause" type="Control" unique_id=88389703]
+[node name="Pause" type="PanelContainer" unique_id=293143533]
 process_mode = 3
-layout_mode = 3
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -240.0
-offset_top = -135.0
-offset_right = 240.0
-offset_bottom = 135.0
-grow_horizontal = 2
-grow_vertical = 2
-size_flags_vertical = 0
-mouse_filter = 2
-theme = ExtResource("1_iri2v")
-script = ExtResource("1_foqgb")
-
-[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=824338216]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -160.0
-offset_top = -55.0
-offset_right = 160.0
-offset_bottom = 57.0
-grow_horizontal = 2
-grow_vertical = 2
-texture = ExtResource("3_moj0k")
-region_rect = Rect2(1, 49, 46, 46)
-patch_margin_left = 24
-patch_margin_top = 24
-patch_margin_right = 24
-patch_margin_bottom = 24
-
-[node name="CloseMenu" type="TextureButton" parent="NinePatchRect" unique_id=975230803]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.95800006
-anchor_top = 0.036000002
-anchor_right = 0.98700005
-anchor_bottom = 0.125
-offset_left = -3.310028
-offset_top = -2.781999
-offset_right = 3.4099731
-offset_bottom = 3.25
-texture_normal = SubResource("AtlasTexture_t3fb8")
-texture_pressed = SubResource("AtlasTexture_25a3s")
-texture_hover = SubResource("AtlasTexture_f4hjj")
-
-[node name="MarginContainer" type="MarginContainer" parent="NinePatchRect" unique_id=748570909]
-layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 2.0
-offset_top = 6.0
-offset_right = -2.6875
-offset_bottom = 0.125
 grow_horizontal = 2
 grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
 mouse_filter = 2
+theme = ExtResource("1_iri2v")
+theme_override_styles/panel = SubResource("StyleBoxFlat_ve8qa")
+script = ExtResource("1_foqgb")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="NinePatchRect/MarginContainer" unique_id=1096589109]
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=385842604]
 layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1891116600]
+layout_mode = 2
+theme_type_variation = &"HeaderLabel"
+text = "PAUSED"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=800808809]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/HBoxContainer" unique_id=2048633889]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 48
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/HBoxContainer/MarginContainer" unique_id=1928063284]
+layout_mode = 2
+size_flags_horizontal = 3
 theme_override_constants/separation = 64
 
-[node name="Restart" type="TextureButton" parent="NinePatchRect/MarginContainer/HBoxContainer" unique_id=1276311643]
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=888434241]
 layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_ixyhc")
-texture_pressed = SubResource("AtlasTexture_cn5ha")
-texture_hover = SubResource("AtlasTexture_kpvrf")
+theme_override_constants/margin_right = 16
 
-[node name="Quit" type="TextureButton" parent="NinePatchRect/MarginContainer/HBoxContainer" unique_id=1568380066]
+[node name="Buttons" type="VBoxContainer" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=1213877393]
 layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_fuq3x")
-texture_pressed = SubResource("AtlasTexture_7i4wi")
-texture_hover = SubResource("AtlasTexture_r40wx")
+theme_override_constants/separation = 12
 
-[connection signal="pressed" from="NinePatchRect/CloseMenu" to="." method="_on_close_menu_pressed"]
-[connection signal="pressed" from="NinePatchRect/MarginContainer/HBoxContainer/Restart" to="." method="_on_restart_pressed"]
-[connection signal="pressed" from="NinePatchRect/MarginContainer/HBoxContainer/Quit" to="." method="_on_quit_pressed"]
+[node name="ResumeButton" type="Button" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/Buttons" unique_id=277282348]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "RESUME"
+icon = ExtResource("3_moj0k")
+alignment = 0
+
+[node name="OptionsButton" type="Button" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/Buttons" unique_id=511738962]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "OPTIONS"
+icon = ExtResource("3_moj0k")
+alignment = 0
+
+[node name="RestartRunButton" type="Button" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/Buttons" unique_id=446900383]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "RESTART RUN"
+icon = ExtResource("3_moj0k")
+alignment = 0
+
+[node name="QuitToMenuButton" type="Button" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/Buttons" unique_id=1051642994]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "QUIT TO MENU"
+icon = ExtResource("3_moj0k")
+alignment = 0
+
+[node name="RunStats" type="VBoxContainer" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=1739155111]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/RunStats" unique_id=318966666]
+custom_minimum_size = Vector2(0, 1)
+custom_maximum_size = Vector2(-1, 1)
+layout_mode = 2
+color = Color(0.42352942, 0.40392157, 0.46666667, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/RunStats" unique_id=1009072223]
+layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_right = 4
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/RunStats/MarginContainer" unique_id=305629551]
+layout_mode = 2
+
+[node name="Label" type="VBoxContainer" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/RunStats/MarginContainer/HBoxContainer" unique_id=287762464]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="TimeLabel" type="Label" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/RunStats/MarginContainer/HBoxContainer/Label" unique_id=1865700761]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
+text = "TIME"
+
+[node name="KillsLabel" type="Label" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/RunStats/MarginContainer/HBoxContainer/Label" unique_id=1346441025]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
+text = "KILLS"
+
+[node name="MilkLabel" type="Label" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/RunStats/MarginContainer/HBoxContainer/Label" unique_id=1869163802]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
+text = "MILK"
+
+[node name="Value" type="VBoxContainer" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/RunStats/MarginContainer/HBoxContainer" unique_id=1716807907]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="TimeLabel" type="Label" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/RunStats/MarginContainer/HBoxContainer/Value" unique_id=381851725]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
+text = "00:00"
+horizontal_alignment = 2
+
+[node name="KillsLabel" type="Label" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/RunStats/MarginContainer/HBoxContainer/Value" unique_id=1028238731]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
+text = "67"
+horizontal_alignment = 2
+
+[node name="MilkLabel" type="Label" parent="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/RunStats/MarginContainer/HBoxContainer/Value" unique_id=1497303258]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
+text = "420"
+horizontal_alignment = 2
+
+[node name="LoadoutInfo" type="PanelContainer" parent="VBoxContainer/HBoxContainer" unique_id=53742125]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_fuq3x")
+
+[connection signal="pressed" from="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/Buttons/ResumeButton" to="." method="_on_resume_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/Buttons/RestartRunButton" to="." method="_on_restart_run_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/Buttons/QuitToMenuButton" to="." method="_on_quit_to_menu_button_pressed"]

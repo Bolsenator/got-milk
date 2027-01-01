@@ -21,9 +21,12 @@ func register_run_overview_ui(run_overview: Control) -> void:
 	run_overview.back_button_pressed.connect(on_load_main_menu)
 	run_overview.descend_pressed.connect(on_play_game)
 
-func register_level_signals(node: Node) -> void:
+func register_level_signals_old(node: Node) -> void:
 	node.restart.connect(on_restart)
-	node.quit.connect(on_quit_game)
+	node.quit.connect(on_quit_game) # To be removed once menu UIs are updated to remove this option
+
+func register_level_signals(node: Node) -> void:
+	node.quit_to_menu.connect(on_load_run_overview)
 
 func register_credits_signals(credits: Control) -> void:
 	credits.back_button_pressed.connect(on_load_main_menu)
