@@ -26,6 +26,11 @@ border_width_bottom = 1
 border_color = Color(0.42352295, 0.4039154, 0.46665955, 1)
 anti_aliasing = false
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_moj0k"]
+bg_color = Color(0.16470589, 0.15294118, 0.1882353, 1)
+border_color = Color(0.42352295, 0.4039154, 0.46665955, 1)
+anti_aliasing = false
+
 [node name="Pause" type="PanelContainer" unique_id=293143533]
 process_mode = 3
 anchors_preset = 15
@@ -34,7 +39,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 3
-size_flags_vertical = 3
 mouse_filter = 2
 theme = ExtResource("1_iri2v")
 theme_override_styles/panel = SubResource("StyleBoxFlat_ve8qa")
@@ -168,6 +172,98 @@ horizontal_alignment = 2
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_fuq3x")
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer/HBoxContainer/LoadoutInfo" unique_id=1853395064]
+custom_minimum_size = Vector2(0, 3)
+layout_mode = 2
+size_flags_vertical = 0
+color = Color(0.76862746, 0.30980393, 0.627451, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/HBoxContainer/LoadoutInfo" unique_id=858433275]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/HBoxContainer/LoadoutInfo/MarginContainer" unique_id=1908873231]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/HBoxContainer/LoadoutInfo/MarginContainer/VBoxContainer" unique_id=1284967644]
+layout_mode = 2
+theme_override_constants/margin_bottom = 8
+
+[node name="Header" type="Label" parent="VBoxContainer/HBoxContainer/LoadoutInfo/MarginContainer/VBoxContainer/MarginContainer" unique_id=1598032514]
+layout_mode = 2
+theme_type_variation = &"HeaderLabel"
+text = "YOUR BUILD"
+
+[node name="Subheader" type="Label" parent="VBoxContainer/HBoxContainer/LoadoutInfo/MarginContainer/VBoxContainer" unique_id=10369131]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
+text = "UPGRADES"
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/HBoxContainer/LoadoutInfo/MarginContainer/VBoxContainer" unique_id=1813133096]
+layout_mode = 2
+size_flags_vertical = 3
+columns = 10
+
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer/HBoxContainer/LoadoutInfo/MarginContainer/VBoxContainer" unique_id=483863973]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_moj0k")
+
+[node name="Separator" type="ColorRect" parent="VBoxContainer/HBoxContainer/LoadoutInfo/MarginContainer/VBoxContainer" unique_id=661403448]
+custom_minimum_size = Vector2(0, 1)
+custom_maximum_size = Vector2(-1, 1)
+layout_mode = 2
+color = Color(0.42352942, 0.40392157, 0.46666667, 1)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/HBoxContainer/LoadoutInfo/MarginContainer/VBoxContainer" unique_id=1721546859]
+layout_mode = 2
+
+[node name="Subheader" type="Label" parent="VBoxContainer/HBoxContainer/LoadoutInfo/MarginContainer/VBoxContainer/HBoxContainer" unique_id=636550705]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
+text = "RELIQUARY"
+
+[node name="Count" type="Label" parent="VBoxContainer/HBoxContainer/LoadoutInfo/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1793386383]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
+text = "MILK BOTTLES 0/0"
+horizontal_alignment = 2
+
+[node name="MilkBottles" type="HBoxContainer" parent="VBoxContainer/HBoxContainer/LoadoutInfo/MarginContainer/VBoxContainer" unique_id=1482046378]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+
+[node name="Separator2" type="ColorRect" parent="VBoxContainer/HBoxContainer/LoadoutInfo/MarginContainer/VBoxContainer" unique_id=1774197455]
+custom_minimum_size = Vector2(0, 1)
+custom_maximum_size = Vector2(-1, 1)
+layout_mode = 2
+color = Color(0.42352942, 0.40392157, 0.46666667, 1)
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/HBoxContainer/LoadoutInfo/MarginContainer/VBoxContainer" unique_id=1243910271]
+layout_mode = 2
+
+[node name="Subheader" type="Label" parent="VBoxContainer/HBoxContainer/LoadoutInfo/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1165171046]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
+text = "HORDE"
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer/LoadoutInfo/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=341838107]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.6666667, 0.63529414, 0.6039216, 1)
+text = "UP TO 5 OF EACH"
+horizontal_alignment = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer/HBoxContainer/LoadoutInfo/MarginContainer/VBoxContainer" unique_id=145135525]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
 
 [connection signal="pressed" from="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/Buttons/ResumeButton" to="." method="_on_resume_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/Buttons/RestartRunButton" to="." method="_on_restart_run_button_pressed"]
